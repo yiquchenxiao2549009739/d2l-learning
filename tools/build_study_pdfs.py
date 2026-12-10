@@ -850,6 +850,10 @@ SPECS = [
          pages="教材 PDF 335-343 · 正文 317-325",
          source="docs/ch08/05_rnn_scratch.md", start="## 01",
          workbook=True, filename="8.5-循环神经网络的从零开始实现-实验手册.pdf"),
+    dict(section="8.6", title="循环神经网络的简洁实现", date="2026-12-10", chapter="第 8 章",
+         pages="教材 PDF 343-347 · 正文 325-329",
+         source="docs/ch08/06_rnn_concise.md", start="## 01",
+         workbook=True, filename="8.6-循环神经网络的简洁实现-实验手册.pdf"),
 ]
 
 
