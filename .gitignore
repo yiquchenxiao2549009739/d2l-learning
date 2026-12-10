@@ -61,6 +61,7 @@ __pycache__/
 !output/pdf/8.4-循环神经网络-实验手册.pdf
 !output/pdf/8.5-循环神经网络的从零开始实现-实验手册.pdf
 !output/pdf/8.6-循环神经网络的简洁实现-实验手册.pdf
+!output/pdf/8.7-通过时间反向传播-实验手册.pdf
 
 # Downloaded data and generated training output
 data/

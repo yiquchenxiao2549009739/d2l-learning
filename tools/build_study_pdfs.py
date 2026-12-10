@@ -854,6 +854,10 @@ SPECS = [
          pages="教材 PDF 343-347 · 正文 325-329",
          source="docs/ch08/06_rnn_concise.md", start="## 01",
          workbook=True, filename="8.6-循环神经网络的简洁实现-实验手册.pdf"),
+    dict(section="8.7", title="通过时间反向传播", date="2026-12-10", chapter="第 8 章",
+         pages="教材 PDF 347-352 · 正文 329-334",
+         source="docs/ch08/07_bptt.md", start="## 01",
+         workbook=True, filename="8.7-通过时间反向传播-实验手册.pdf"),
 ]
 
 
