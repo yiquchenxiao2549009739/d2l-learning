@@ -842,6 +842,10 @@ SPECS = [
          pages="教材 PDF 321-330 · 正文 303-312",
          source="docs/ch08/03_language_models.md", start="## 01",
          workbook=True, filename="8.3-语言模型和数据集-实验手册.pdf"),
+    dict(section="8.4", title="循环神经网络", date="2026-12-10", chapter="第 8 章",
+         pages="教材 PDF 330-335 · 正文 312-317",
+         source="docs/ch08/04_recurrent_neural_networks.md", start="## 01",
+         workbook=True, filename="8.4-循环神经网络-实验手册.pdf"),
 ]
 
 
