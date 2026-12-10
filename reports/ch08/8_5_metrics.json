@@ -1,0 +1,1386 @@
+{
+  "split": [
+    10000,
+    3000,
+    3000
+  ],
+  "vocab_size": 28,
+  "seed": 8501,
+  "loader_seed": 8502,
+  "formal": {
+    "sequential": {
+      "config": {
+        "hidden": 128,
+        "steps": 35,
+        "epochs": 100,
+        "lr": 1.0,
+        "clip": 1.0,
+        "activation": "tanh",
+        "embedding": 0,
+        "batch_size": 32,
+        "span": 1,
+        "joint": false
+      },
+      "parameters": 23708,
+      "history": [
+        {
+          "nll": 3.2172879082815986,
+          "perplexity": 24.960333587147232,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.19331441819667816,
+          "epoch": 1,
+          "validation": {
+            "tokens": 2999,
+            "nll": 3.0893977293375134,
+            "perplexity": 21.963845811523576
+          },
+          "frozen_train": {
+            "tokens": 9999,
+            "nll": 3.097981136767241,
+            "perplexity": 22.153181860631733
+          }
+        },
+        {
+          "nll": 2.781841141836984,
+          "perplexity": 16.14872568879557,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.33591240644454956,
+          "epoch": 10,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.7083380312154834,
+            "perplexity": 15.004318073105026
+          },
+          "frozen_train": {
+            "tokens": 9999,
+            "nll": 2.751959010140516,
+            "perplexity": 15.673305994310153
+          }
+        },
+        {
+          "nll": 2.4348950249808174,
+          "perplexity": 11.41462040047608,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.465310275554657,
+          "epoch": 20,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.40860889990674,
+            "perplexity": 11.11848345867952
+          },
+          "frozen_train": {
+            "tokens": 9999,
+            "nll": 2.453587908305601,
+            "perplexity": 11.629999322843597
+          }
+        },
+        {
+          "nll": 2.3367551803588866,
+          "perplexity": 10.34760591463547,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.38020265102386475,
+          "epoch": 30,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.315569545317189,
+            "perplexity": 10.130691163661092
+          },
+          "frozen_train": {
+            "tokens": 9999,
+            "nll": 2.3341252925646567,
+            "perplexity": 10.32042862441686
+          }
+        },
+        {
+          "nll": 2.2578856876918247,
+          "perplexity": 9.562848928021717,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.3316653370857239,
+          "epoch": 40,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.254603040898073,
+            "perplexity": 9.531508939847564
+          },
+          "frozen_train": {
+            "tokens": 9999,
+            "nll": 2.2462125557495933,
+            "perplexity": 9.451869529508938
+          }
+        },
+        {
+          "nll": 2.1848146166120257,
+          "perplexity": 8.88900052758428,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.2688768804073334,
+          "epoch": 50,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.206887339623462,
+            "perplexity": 9.087386377551576
+          },
+          "frozen_train": {
+            "tokens": 9999,
+            "nll": 2.1853471388398606,
+            "perplexity": 8.893735378543253
+          }
+        },
+        {
+          "nll": 2.1450175421578543,
+          "perplexity": 8.542191084444193,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.36716166138648987,
+          "epoch": 60,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.180631985462439,
+            "perplexity": 8.851898762677138
+          },
+          "frozen_train": {
+            "tokens": 9999,
+            "nll": 2.1415106262823547,
+            "perplexity": 8.512286805461997
+          }
+        },
+        {
+          "nll": 2.101840128217425,
+          "perplexity": 8.181210546355317,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.48569995164871216,
+          "epoch": 70,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.146650896266366,
+            "perplexity": 8.556154908177653
+          },
+          "frozen_train": {
+            "tokens": 9999,
+            "nll": 2.0661368787330394,
+            "perplexity": 7.894267622917262
+          }
+        },
+        {
+          "nll": 2.0297082628522602,
+          "perplexity": 7.611865370931103,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.5337996482849121,
+          "epoch": 80,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.117928563773374,
+            "perplexity": 8.31389792917407
+          },
+          "frozen_train": {
+            "tokens": 9999,
+            "nll": 2.012249303085826,
+            "perplexity": 7.480123504043402
+          }
+        },
+        {
+          "nll": 1.9681283405848913,
+          "perplexity": 7.1572679761828075,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.5286902785301208,
+          "epoch": 90,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.100987565720149,
+            "perplexity": 8.17423852552523
+          },
+          "frozen_train": {
+            "tokens": 9999,
+            "nll": 1.9473593389765003,
+            "perplexity": 7.010151683530363
+          }
+        },
+        {
+          "nll": 1.9072483198983328,
+          "perplexity": 6.73453200135329,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.6161513328552246,
+          "epoch": 100,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.11012433170676,
+            "perplexity": 8.249266866298187
+          },
+          "frozen_train": {
+            "tokens": 9999,
+            "nll": 1.901599100797531,
+            "perplexity": 6.696594414300928
+          }
+        }
+      ],
+      "tokens": 896000,
+      "updates": 800,
+      "clipped_updates": 0,
+      "max_grad": 0.7614615559577942,
+      "test": {
+        "tokens": 2999,
+        "nll": 2.151274517958623,
+        "perplexity": 8.59580692894545
+      },
+      "generation": {
+        "greedy": "time traveller dimension and the time traveller dimension and th",
+        "alpha_1": "time traveller this fof t oucenel ip at her man ansucrigaby al s",
+        "alpha_2": "time traveller this four the ond the time s ment in travely the "
+      }
+    },
+    "random": {
+      "config": {
+        "hidden": 128,
+        "steps": 35,
+        "epochs": 100,
+        "lr": 1.0,
+        "clip": 1.0,
+        "activation": "tanh",
+        "embedding": 0,
+        "batch_size": 32,
+        "span": 1,
+        "joint": false
+      },
+      "parameters": 23708,
+      "history": [
+        {
+          "nll": 3.2179373604910713,
+          "perplexity": 24.976549396071075,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.19530771672725677,
+          "epoch": 1,
+          "validation": {
+            "tokens": 2999,
+            "nll": 3.0898716625431133,
+            "perplexity": 21.97425767444523
+          },
+          "frozen_train": {
+            "tokens": 9999,
+            "nll": 3.0984773358317277,
+            "perplexity": 22.164176976403866
+          }
+        },
+        {
+          "nll": 2.7780671528407503,
+          "perplexity": 16.087895434298805,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.25462275743484497,
+          "epoch": 10,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.7030076156977456,
+            "perplexity": 14.924551606290477
+          },
+          "frozen_train": {
+            "tokens": 9999,
+            "nll": 2.7448481286879907,
+            "perplexity": 15.562250293334783
+          }
+        },
+        {
+          "nll": 2.4473776136125838,
+          "perplexity": 11.557997407737348,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.4897114336490631,
+          "epoch": 20,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.3580275405522544,
+            "perplexity": 10.57008181919971
+          },
+          "frozen_train": {
+            "tokens": 9999,
+            "nll": 2.4137808380752626,
+            "perplexity": 11.176136528197768
+          }
+        },
+        {
+          "nll": 2.33690368107387,
+          "perplexity": 10.349142655612903,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.23921191692352295,
+          "epoch": 30,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.2801167130987023,
+            "perplexity": 9.777821542785828
+          },
+          "frozen_train": {
+            "tokens": 9999,
+            "nll": 2.312740827610593,
+            "perplexity": 10.102074791087785
+          }
+        },
+        {
+          "nll": 2.2573716844831195,
+          "perplexity": 9.55793485602093,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.27634668350219727,
+          "epoch": 40,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.24012588445009,
+            "perplexity": 9.394513836217104
+          },
+          "frozen_train": {
+            "tokens": 9999,
+            "nll": 2.2415248959740945,
+            "perplexity": 9.40766606725262
+          }
+        },
+        {
+          "nll": 2.216106986999512,
+          "perplexity": 9.171556287752388,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.40568721294403076,
+          "epoch": 50,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.1948151494630697,
+            "perplexity": 8.978341252214994
+          },
+          "frozen_train": {
+            "tokens": 9999,
+            "nll": 2.176611485916658,
+            "perplexity": 8.816381154829042
+          }
+        },
+        {
+          "nll": 2.1570587975638253,
+          "perplexity": 8.645671556097374,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.41618841886520386,
+          "epoch": 60,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.169126459104532,
+            "perplexity": 8.750636662092411
+          },
+          "frozen_train": {
+            "tokens": 9999,
+            "nll": 2.1281710049667075,
+            "perplexity": 8.399490128061487
+          }
+        },
+        {
+          "nll": 2.1000562940325054,
+          "perplexity": 8.166629632141765,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.3655618727207184,
+          "epoch": 70,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.148525715033266,
+            "perplexity": 8.572211194582467
+          },
+          "frozen_train": {
+            "tokens": 9999,
+            "nll": 2.075443356904355,
+            "perplexity": 7.968078378590046
+          }
+        },
+        {
+          "nll": 2.0673803329467773,
+          "perplexity": 7.904089888760697,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.5223274230957031,
+          "epoch": 80,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.1356667890354726,
+            "perplexity": 8.462687453196393
+          },
+          "frozen_train": {
+            "tokens": 9999,
+            "nll": 2.031930357494978,
+            "perplexity": 7.6287984626916305
+          }
+        },
+        {
+          "nll": 2.011031287057059,
+          "perplexity": 7.471018140083645,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.5736554861068726,
+          "epoch": 90,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.0944065273344696,
+            "perplexity": 8.120620173748383
+          },
+          "frozen_train": {
+            "tokens": 9999,
+            "nll": 1.9612539802411637,
+            "perplexity": 7.108235065082551
+          }
+        },
+        {
+          "nll": 1.9644138063703265,
+          "perplexity": 7.1307313754702495,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.578258752822876,
+          "epoch": 100,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.0787561002593313,
+            "perplexity": 7.994518347526412
+          },
+          "frozen_train": {
+            "tokens": 9999,
+            "nll": 1.909164560712663,
+            "perplexity": 6.747449358870852
+          }
+        }
+      ],
+      "tokens": 896000,
+      "updates": 800,
+      "clipped_updates": 0,
+      "max_grad": 0.6740729808807373,
+      "test": {
+        "tokens": 2999,
+        "nll": 2.1447079471843806,
+        "perplexity": 8.539546874360193
+      },
+      "generation": {
+        "greedy": "time traveller the time traveller the time traveller the time tr",
+        "alpha_1": "time travelleris to mof thoucenighthitancensemf wiszerigaby alle",
+        "alpha_2": "time traveller this foust of speatthe the timentions and he mans"
+      }
+    }
+  },
+  "validation_runs": {
+    "baseline": {
+      "config": {
+        "hidden": 64,
+        "steps": 35,
+        "epochs": 20,
+        "lr": 1.0,
+        "clip": 1.0,
+        "activation": "tanh",
+        "embedding": 0,
+        "batch_size": 32,
+        "span": 1,
+        "joint": false
+      },
+      "parameters": 7772,
+      "history": [
+        {
+          "nll": 3.2188281467982702,
+          "perplexity": 24.998808076666265,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.19232529401779175,
+          "epoch": 1,
+          "validation": {
+            "tokens": 2999,
+            "nll": 3.094212627760686,
+            "perplexity": 22.06985450382893
+          }
+        },
+        {
+          "nll": 2.809634508405413,
+          "perplexity": 16.60384854256634,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.3290632367134094,
+          "epoch": 10,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.792107943655372,
+            "perplexity": 16.315375471369048
+          }
+        },
+        {
+          "nll": 2.465622329711914,
+          "perplexity": 11.770805194876354,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.24267327785491943,
+          "epoch": 20,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.4056124838243607,
+            "perplexity": 11.085217719919298
+          }
+        }
+      ],
+      "tokens": 179200,
+      "updates": 160,
+      "clipped_updates": 0,
+      "max_grad": 0.6093947291374207
+    },
+    "hidden_128": {
+      "config": {
+        "hidden": 128,
+        "steps": 35,
+        "epochs": 20,
+        "lr": 1.0,
+        "clip": 1.0,
+        "activation": "tanh",
+        "embedding": 0,
+        "batch_size": 32,
+        "span": 1,
+        "joint": false
+      },
+      "parameters": 23708,
+      "history": [
+        {
+          "nll": 3.2172879082815986,
+          "perplexity": 24.960333587147232,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.19331441819667816,
+          "epoch": 1,
+          "validation": {
+            "tokens": 2999,
+            "nll": 3.0893977293375134,
+            "perplexity": 21.963845811523576
+          }
+        },
+        {
+          "nll": 2.781841141836984,
+          "perplexity": 16.14872568879557,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.33591240644454956,
+          "epoch": 10,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.7083380312154834,
+            "perplexity": 15.004318073105026
+          }
+        },
+        {
+          "nll": 2.4348950249808174,
+          "perplexity": 11.41462040047608,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.465310275554657,
+          "epoch": 20,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.40860889990674,
+            "perplexity": 11.11848345867952
+          }
+        }
+      ],
+      "tokens": 179200,
+      "updates": 160,
+      "clipped_updates": 0,
+      "max_grad": 0.5268073081970215
+    },
+    "steps_20": {
+      "config": {
+        "hidden": 64,
+        "steps": 20,
+        "epochs": 20,
+        "lr": 1.0,
+        "clip": 1.0,
+        "activation": "tanh",
+        "embedding": 0,
+        "batch_size": 32,
+        "span": 1,
+        "joint": false
+      },
+      "parameters": 7772,
+      "history": [
+        {
+          "nll": 3.1415723292032878,
+          "perplexity": 23.14022231717765,
+          "tokens": 9600,
+          "updates": 15,
+          "clipped_updates": 0,
+          "max_grad": 0.20265275239944458,
+          "epoch": 1,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.989630520761152,
+            "perplexity": 19.878336501912674
+          }
+        },
+        {
+          "nll": 2.5067794799804686,
+          "perplexity": 12.265365530288534,
+          "tokens": 9600,
+          "updates": 15,
+          "clipped_updates": 0,
+          "max_grad": 0.27260884642601013,
+          "epoch": 10,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.4066826138905024,
+            "perplexity": 11.09708669423157
+          }
+        },
+        {
+          "nll": 2.3102287673950195,
+          "perplexity": 10.076729618538431,
+          "tokens": 9600,
+          "updates": 15,
+          "clipped_updates": 0,
+          "max_grad": 0.351179838180542,
+          "epoch": 20,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.278571243006295,
+            "perplexity": 9.762721883064241
+          }
+        }
+      ],
+      "tokens": 192000,
+      "updates": 300,
+      "clipped_updates": 0,
+      "max_grad": 0.4721730947494507
+    },
+    "lr_2": {
+      "config": {
+        "hidden": 64,
+        "steps": 35,
+        "epochs": 20,
+        "lr": 2.0,
+        "clip": 1.0,
+        "activation": "tanh",
+        "embedding": 0,
+        "batch_size": 32,
+        "span": 1,
+        "joint": false
+      },
+      "parameters": 7772,
+      "history": [
+        {
+          "nll": 3.142838886805943,
+          "perplexity": 23.169549309922967,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.19232529401779175,
+          "epoch": 1,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.9793988845077264,
+            "perplexity": 19.675985549451784
+          }
+        },
+        {
+          "nll": 2.48816340310233,
+          "perplexity": 12.039144747566274,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.24129623174667358,
+          "epoch": 10,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.399307126321567,
+            "perplexity": 11.015541357233554
+          }
+        },
+        {
+          "nll": 2.312504005432129,
+          "perplexity": 10.099682678992533,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.2738323211669922,
+          "epoch": 20,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.2879830767767317,
+            "perplexity": 9.855040762059835
+          }
+        }
+      ],
+      "tokens": 179200,
+      "updates": 160,
+      "clipped_updates": 0,
+      "max_grad": 0.4317275583744049
+    },
+    "epochs_40": {
+      "config": {
+        "hidden": 64,
+        "steps": 35,
+        "epochs": 40,
+        "lr": 1.0,
+        "clip": 1.0,
+        "activation": "tanh",
+        "embedding": 0,
+        "batch_size": 32,
+        "span": 1,
+        "joint": false
+      },
+      "parameters": 7772,
+      "history": [
+        {
+          "nll": 3.2188281467982702,
+          "perplexity": 24.998808076666265,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.19232529401779175,
+          "epoch": 1,
+          "validation": {
+            "tokens": 2999,
+            "nll": 3.094212627760686,
+            "perplexity": 22.06985450382893
+          }
+        },
+        {
+          "nll": 2.809634508405413,
+          "perplexity": 16.60384854256634,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.3290632367134094,
+          "epoch": 10,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.792107943655372,
+            "perplexity": 16.315375471369048
+          }
+        },
+        {
+          "nll": 2.465622329711914,
+          "perplexity": 11.770805194876354,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.24267327785491943,
+          "epoch": 20,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.4056124838243607,
+            "perplexity": 11.085217719919298
+          }
+        },
+        {
+          "nll": 2.3501343045915877,
+          "perplexity": 10.486978079459155,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.2393377423286438,
+          "epoch": 30,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.302113348899503,
+            "perplexity": 9.995283671592075
+          }
+        },
+        {
+          "nll": 2.2848209381103515,
+          "perplexity": 9.823926975586875,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.349570631980896,
+          "epoch": 40,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.267548530886435,
+            "perplexity": 9.655701123338247
+          }
+        }
+      ],
+      "tokens": 358400,
+      "updates": 320,
+      "clipped_updates": 0,
+      "max_grad": 0.6093947291374207
+    },
+    "embedding_12": {
+      "config": {
+        "hidden": 64,
+        "steps": 35,
+        "epochs": 20,
+        "lr": 1.0,
+        "clip": 1.0,
+        "activation": "tanh",
+        "embedding": 12,
+        "batch_size": 32,
+        "span": 1,
+        "joint": false
+      },
+      "parameters": 7084,
+      "history": [
+        {
+          "nll": 3.219438171386719,
+          "perplexity": 25.014062616624113,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.19184035062789917,
+          "epoch": 1,
+          "validation": {
+            "tokens": 2999,
+            "nll": 3.096004556043421,
+            "perplexity": 22.109437554712603
+          }
+        },
+        {
+          "nll": 2.8637375967843193,
+          "perplexity": 17.526913201135052,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.14737220108509064,
+          "epoch": 10,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.8377411662041645,
+            "perplexity": 17.07714749979309
+          }
+        },
+        {
+          "nll": 2.8621788024902344,
+          "perplexity": 17.499613631578626,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.12785503268241882,
+          "epoch": 20,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.8342475954712767,
+            "perplexity": 17.01759136943731
+          }
+        }
+      ],
+      "tokens": 179200,
+      "updates": 160,
+      "clipped_updates": 0,
+      "max_grad": 0.23729702830314636
+    },
+    "no_clip": {
+      "config": {
+        "hidden": 64,
+        "steps": 35,
+        "epochs": 20,
+        "lr": 1.0,
+        "clip": 0,
+        "activation": "tanh",
+        "embedding": 0,
+        "batch_size": 32,
+        "span": 1,
+        "joint": false
+      },
+      "parameters": 7772,
+      "history": [
+        {
+          "nll": 3.2188281467982702,
+          "perplexity": 24.998808076666265,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.19232529401779175,
+          "epoch": 1,
+          "validation": {
+            "tokens": 2999,
+            "nll": 3.094212627760686,
+            "perplexity": 22.06985450382893
+          }
+        },
+        {
+          "nll": 2.809634508405413,
+          "perplexity": 16.60384854256634,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.3290632367134094,
+          "epoch": 10,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.792107943655372,
+            "perplexity": 16.315375471369048
+          }
+        },
+        {
+          "nll": 2.465622329711914,
+          "perplexity": 11.770805194876354,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.24267327785491943,
+          "epoch": 20,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.4056124838243607,
+            "perplexity": 11.085217719919298
+          }
+        }
+      ],
+      "tokens": 179200,
+      "updates": 160,
+      "clipped_updates": 0,
+      "max_grad": 0.6093947291374207
+    },
+    "relu": {
+      "config": {
+        "hidden": 64,
+        "steps": 35,
+        "epochs": 20,
+        "lr": 1.0,
+        "clip": 1.0,
+        "activation": "relu",
+        "embedding": 0,
+        "batch_size": 32,
+        "span": 1,
+        "joint": false
+      },
+      "parameters": 7772,
+      "history": [
+        {
+          "nll": 3.2197345461164204,
+          "perplexity": 25.021477251371763,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.19179247319698334,
+          "epoch": 1,
+          "validation": {
+            "tokens": 2999,
+            "nll": 3.0967352276605222,
+            "perplexity": 22.12559819654607
+          }
+        },
+        {
+          "nll": 2.8226064682006835,
+          "perplexity": 16.820636037717307,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.41392722725868225,
+          "epoch": 10,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.76038243318248,
+            "perplexity": 15.8058864880332
+          }
+        },
+        {
+          "nll": 2.4903812953404016,
+          "perplexity": 12.065875905711357,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.4138644337654114,
+          "epoch": 20,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.4158789242613747,
+            "perplexity": 11.199609641558474
+          }
+        }
+      ],
+      "tokens": 179200,
+      "updates": 160,
+      "clipped_updates": 0,
+      "max_grad": 0.9918743371963501
+    },
+    "relu_no_clip": {
+      "config": {
+        "hidden": 64,
+        "steps": 35,
+        "epochs": 20,
+        "lr": 1.0,
+        "clip": 0,
+        "activation": "relu",
+        "embedding": 0,
+        "batch_size": 32,
+        "span": 1,
+        "joint": false
+      },
+      "parameters": 7772,
+      "history": [
+        {
+          "nll": 3.2197345461164204,
+          "perplexity": 25.021477251371763,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.19179247319698334,
+          "epoch": 1,
+          "validation": {
+            "tokens": 2999,
+            "nll": 3.0967352276605222,
+            "perplexity": 22.12559819654607
+          }
+        },
+        {
+          "nll": 2.8226064682006835,
+          "perplexity": 16.820636037717307,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.41392722725868225,
+          "epoch": 10,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.76038243318248,
+            "perplexity": 15.8058864880332
+          }
+        },
+        {
+          "nll": 2.4903812953404016,
+          "perplexity": 12.065875905711357,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.4138644337654114,
+          "epoch": 20,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.4158789242613747,
+            "perplexity": 11.199609641558474
+          }
+        }
+      ],
+      "tokens": 179200,
+      "updates": 160,
+      "clipped_updates": 0,
+      "max_grad": 0.9918743371963501
+    },
+    "stress_tanh": {
+      "config": {
+        "hidden": 64,
+        "steps": 35,
+        "epochs": 4,
+        "lr": 8.0,
+        "clip": 1.0,
+        "activation": "tanh",
+        "embedding": 0,
+        "batch_size": 32,
+        "span": 1,
+        "joint": false
+      },
+      "parameters": 7772,
+      "history": [
+        {
+          "nll": 2.986825861249651,
+          "perplexity": 19.822662645969316,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.19232529401779175,
+          "epoch": 1,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.8420336177326035,
+            "perplexity": 17.150607877442003
+          }
+        },
+        {
+          "nll": 14.231945364815848,
+          "perplexity": 1516545.1297477449,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 8,
+          "max_grad": 7.623960971832275,
+          "epoch": 4,
+          "validation": {
+            "tokens": 2999,
+            "nll": 6.698899796025759,
+            "perplexity": 811.5125045575498
+          }
+        }
+      ],
+      "tokens": 35840,
+      "updates": 32,
+      "clipped_updates": 15,
+      "max_grad": 9.763553619384766
+    },
+    "stress_tanh_no_clip": {
+      "config": {
+        "hidden": 64,
+        "steps": 35,
+        "epochs": 4,
+        "lr": 8.0,
+        "clip": 0,
+        "activation": "tanh",
+        "embedding": 0,
+        "batch_size": 32,
+        "span": 1,
+        "joint": false
+      },
+      "parameters": 7772,
+      "history": [
+        {
+          "nll": 2.986825861249651,
+          "perplexity": 19.822662645969316,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.19232529401779175,
+          "epoch": 1,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.8420336177326035,
+            "perplexity": 17.150607877442003
+          }
+        },
+        {
+          "nll": 153.49825613839286,
+          "perplexity": 4.607290779207472e+66,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 8.01132583618164,
+          "epoch": 4,
+          "validation": {
+            "tokens": 2999,
+            "nll": 172.68930594052185,
+            "perplexity": 9.954344200599789e+74
+          }
+        }
+      ],
+      "tokens": 35840,
+      "updates": 32,
+      "clipped_updates": 0,
+      "max_grad": 3190.514404296875
+    },
+    "stress_relu": {
+      "config": {
+        "hidden": 64,
+        "steps": 35,
+        "epochs": 4,
+        "lr": 8.0,
+        "clip": 1.0,
+        "activation": "relu",
+        "embedding": 0,
+        "batch_size": 32,
+        "span": 1,
+        "joint": false
+      },
+      "parameters": 7772,
+      "history": [
+        {
+          "nll": 2.9939288548060827,
+          "perplexity": 19.963964128691472,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.19179247319698334,
+          "epoch": 1,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.8495579866140277,
+            "perplexity": 17.280142098138935
+          }
+        },
+        {
+          "nll": 2.7624173028128487,
+          "perplexity": 15.83808215230912,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.6429139971733093,
+          "epoch": 4,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.637212846787145,
+            "perplexity": 13.974201040589476
+          }
+        }
+      ],
+      "tokens": 35840,
+      "updates": 32,
+      "clipped_updates": 0,
+      "max_grad": 0.6429139971733093
+    },
+    "stress_relu_no_clip": {
+      "config": {
+        "hidden": 64,
+        "steps": 35,
+        "epochs": 4,
+        "lr": 8.0,
+        "clip": 0,
+        "activation": "relu",
+        "embedding": 0,
+        "batch_size": 32,
+        "span": 1,
+        "joint": false
+      },
+      "parameters": 7772,
+      "history": [
+        {
+          "nll": 2.9939288548060827,
+          "perplexity": 19.963964128691472,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.19179247319698334,
+          "epoch": 1,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.8495579866140277,
+            "perplexity": 17.280142098138935
+          }
+        },
+        {
+          "nll": 2.7624173028128487,
+          "perplexity": 15.83808215230912,
+          "tokens": 8960,
+          "updates": 8,
+          "clipped_updates": 0,
+          "max_grad": 0.6429139971733093,
+          "epoch": 4,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.637212846787145,
+            "perplexity": 13.974201040589476
+          }
+        }
+      ],
+      "tokens": 35840,
+      "updates": 32,
+      "clipped_updates": 0,
+      "max_grad": 0.6429139971733093
+    }
+  },
+  "graph": {
+    "reuse_freed_graph": true,
+    "cut": {
+      "config": {
+        "hidden": 64,
+        "steps": 35,
+        "epochs": 10,
+        "lr": 1.0,
+        "clip": 1.0,
+        "activation": "tanh",
+        "embedding": 0,
+        "batch_size": 32,
+        "span": 2,
+        "joint": false
+      },
+      "parameters": 7772,
+      "history": [
+        {
+          "nll": 3.2783816473824636,
+          "perplexity": 26.532798511636425,
+          "tokens": 8960,
+          "updates": 4,
+          "clipped_updates": 0,
+          "max_grad": 0.1949240267276764,
+          "epoch": 1,
+          "validation": {
+            "tokens": 2999,
+            "nll": 3.1928976834237717,
+            "perplexity": 24.35890968498047
+          }
+        },
+        {
+          "nll": 2.8702193668910434,
+          "perplexity": 17.640887602080948,
+          "tokens": 8960,
+          "updates": 4,
+          "clipped_updates": 0,
+          "max_grad": 0.06725757569074631,
+          "epoch": 10,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.8406517382421743,
+            "perplexity": 17.12692417195006
+          }
+        }
+      ],
+      "tokens": 89600,
+      "updates": 40,
+      "clipped_updates": 0,
+      "max_grad": 0.1949240267276764
+    },
+    "joined": {
+      "config": {
+        "hidden": 64,
+        "steps": 35,
+        "epochs": 10,
+        "lr": 1.0,
+        "clip": 1.0,
+        "activation": "tanh",
+        "embedding": 0,
+        "batch_size": 32,
+        "span": 2,
+        "joint": true
+      },
+      "parameters": 7772,
+      "history": [
+        {
+          "nll": 3.2783816473824636,
+          "perplexity": 26.532798511636425,
+          "tokens": 8960,
+          "updates": 4,
+          "clipped_updates": 0,
+          "max_grad": 0.1949237734079361,
+          "epoch": 1,
+          "validation": {
+            "tokens": 2999,
+            "nll": 3.1928976528960176,
+            "perplexity": 24.35890894135768
+          }
+        },
+        {
+          "nll": 2.8700293677193778,
+          "perplexity": 17.637536166444185,
+          "tokens": 8960,
+          "updates": 4,
+          "clipped_updates": 0,
+          "max_grad": 0.06793753802776337,
+          "epoch": 10,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.840444973764041,
+            "perplexity": 17.123383298487663
+          }
+        }
+      ],
+      "tokens": 89600,
+      "updates": 40,
+      "clipped_updates": 0,
+      "max_grad": 0.1949237734079361
+    }
+  }
+}

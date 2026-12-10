@@ -1,0 +1,81 @@
+{
+  "experiment": {
+    "held_targets": 2999,
+    "candidates_checked": 13,
+    "relu_positive_gain_derivative": 3325.256730079651
+  },
+  "independent": {
+    "numpy_steps": 5,
+    "logits_difference": 8.774230231267666e-09,
+    "gradient_difference": 2.6463190194725428e-08,
+    "parameter_difference": 7.678946367661865e-09
+  },
+  "practice": {
+    "default": "encoded / first labels: (6, 2, 3) [1, 0, 2, 1, 0, 2]\nscores / state: (12, 3) (2, 5)\ntoy clip: 5.0 [-0.6, -0.8]\ntrained: 12 / 12 PPL 1.013843\ngreedy: abcabc\n",
+    "variants": {
+      "hidden = 3": [
+        "trained: 12 / 12 PPL 1.021964",
+        "greedy: abcabc"
+      ],
+      "step([toy],.5,0)": [
+        "trained: 12 / 12 PPL 1.013843",
+        "greedy: abcabc"
+      ],
+      "prefix = 'bc'": [
+        "trained: 12 / 12 PPL 1.013843",
+        "greedy: bcabca"
+      ],
+      "epochs = 5": [
+        "trained: 8 / 12 PPL 2.570161",
+        "greedy: abcbcb"
+      ]
+    },
+    "exercise_reference": "训练样本 12/12，困惑度 1.026388，abc 的下一项 d\n",
+    "todos": 8
+  },
+  "pdf": {
+    "pages": 22,
+    "bookmarks": 22,
+    "figures": 4,
+    "embedded_fonts": {
+      "/AAAAAA+MicrosoftYaHei-Bold-0": true,
+      "/AAAAAB+MicrosoftYaHei-Bold-0": true,
+      "/AAAAAA+MicrosoftYaHei-0": true,
+      "/AAAAAB+MicrosoftYaHei-0": true,
+      "/AAAAAC+MicrosoftYaHei-0": true,
+      "/AAAAAA+Consolas": true
+    },
+    "sha256": "43f12a36b2645adf979d91d14132bd7ad7bb6d4ed1022651d80f929149685b42",
+    "dpi": 105,
+    "visually_reviewed_pages": 22
+  },
+  "scope": {
+    "baseline_entries": 793,
+    "unrelated_unchanged": 786,
+    "scoped_paths": 21
+  },
+  "toc": {
+    "covered": 48,
+    "main_total": 114,
+    "main_remaining": 66,
+    "appendix_remaining": 6,
+    "all_remaining": 72,
+    "remaining_by_chapter": {
+      "8": 2,
+      "9": 8,
+      "10": 7,
+      "11": 11,
+      "12": 7,
+      "13": 14,
+      "14": 10,
+      "15": 7,
+      "16": 6
+    }
+  },
+  "cli": {
+    "custom_text_route": true,
+    "unchanged_record": true,
+    "invalid_cli": 2,
+    "default_json_replayed": true
+  }
+}
