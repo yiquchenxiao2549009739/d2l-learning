@@ -858,6 +858,18 @@ SPECS = [
          pages="教材 PDF 347-352 · 正文 329-334",
          source="docs/ch08/07_bptt.md", start="## 01",
          workbook=True, filename="8.7-通过时间反向传播-实验手册.pdf"),
+    dict(section="9.1", title="门控循环单元（GRU）", date="2026-12-11", chapter="第 9 章",
+         pages="教材 PDF 353-360 · 正文 335-342",
+         source="docs/ch09/01_gru.md", start="## 01",
+         workbook=True, filename="9.1-门控循环单元（GRU）-实验手册.pdf"),
+    dict(section="9.2", title="长短期记忆网络（LSTM）", date="2026-12-11", chapter="第 9 章",
+         pages="教材 PDF 360-367 · 正文 342-349",
+         source="docs/ch09/02_lstm.md", start="## 01",
+         workbook=True, filename="9.2-长短期记忆网络（LSTM）-实验手册.pdf"),
+    dict(section="9.3", title="深度循环神经网络", date="2026-12-11", chapter="第 9 章",
+         pages="教材 PDF 367-369 · 正文 349-351",
+         source="docs/ch09/03_deep_rnn.md", start="## 01",
+         workbook=True, filename="9.3-深度循环神经网络-实验手册.pdf"),
 ]
 
 

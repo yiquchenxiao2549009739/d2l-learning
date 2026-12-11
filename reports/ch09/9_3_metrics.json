@@ -1,0 +1,379 @@
+{
+  "models": {
+    "lstm_2l_10k": {
+      "parameters": 59164,
+      "updates": 240,
+      "epochs": 30,
+      "training_seconds": 1.741896800000001,
+      "clipped": 0,
+      "train_chars": 10000,
+      "batch_size": 32,
+      "num_steps": 35,
+      "lr": 0.008,
+      "trace": [
+        {
+          "epoch": 1,
+          "updates": 8,
+          "tokens": 8960,
+          "online_ppl": 21.657532049416357,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.8531525736850436,
+            "perplexity": 17.342368846239392
+          }
+        },
+        {
+          "epoch": 5,
+          "updates": 40,
+          "tokens": 44800,
+          "online_ppl": 17.315655217649436,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.8210906320987204,
+            "perplexity": 16.79515802547726
+          }
+        },
+        {
+          "epoch": 10,
+          "updates": 80,
+          "tokens": 89600,
+          "online_ppl": 11.885325812220096,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.45031533236502,
+            "perplexity": 11.592001476202332
+          }
+        },
+        {
+          "epoch": 15,
+          "updates": 120,
+          "tokens": 134400,
+          "online_ppl": 9.845815589774219,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.3312626934401313,
+            "perplexity": 10.290927619392885
+          }
+        },
+        {
+          "epoch": 20,
+          "updates": 160,
+          "tokens": 179200,
+          "online_ppl": 8.467831015129846,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.2430755752609266,
+            "perplexity": 9.422265656875632
+          }
+        },
+        {
+          "epoch": 25,
+          "updates": 200,
+          "tokens": 224000,
+          "online_ppl": 7.133876617279562,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.1846184598560847,
+            "perplexity": 8.887257061079188
+          }
+        },
+        {
+          "epoch": 30,
+          "updates": 240,
+          "tokens": 268800,
+          "online_ppl": 6.019755580940692,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.1418667214836584,
+            "perplexity": 8.515318529704736
+          }
+        }
+      ],
+      "generation": "time traveller the time traveller the time traveller t",
+      "test": {
+        "tokens": 2999,
+        "nll": 2.0683649793868466,
+        "perplexity": 7.9118764556102095
+      }
+    },
+    "gru_2l_10k": {
+      "parameters": 44828,
+      "updates": 240,
+      "epochs": 30,
+      "training_seconds": 3.2282371000000016,
+      "clipped": 0,
+      "train_chars": 10000,
+      "batch_size": 32,
+      "num_steps": 35,
+      "lr": 0.008,
+      "trace": [
+        {
+          "epoch": 1,
+          "updates": 8,
+          "tokens": 8960,
+          "online_ppl": 21.153577554318062,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.869064493869376,
+            "perplexity": 17.62052637648913
+          }
+        },
+        {
+          "epoch": 5,
+          "updates": 40,
+          "tokens": 44800,
+          "online_ppl": 11.31535680482942,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.4233361905954327,
+            "perplexity": 11.283440298771342
+          }
+        },
+        {
+          "epoch": 10,
+          "updates": 80,
+          "tokens": 89600,
+          "online_ppl": 7.807896844594142,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.2117053518775465,
+            "perplexity": 9.131275159921817
+          }
+        },
+        {
+          "epoch": 15,
+          "updates": 120,
+          "tokens": 134400,
+          "online_ppl": 5.672291185233674,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.119894808075674,
+            "perplexity": 8.330261165395358
+          }
+        },
+        {
+          "epoch": 20,
+          "updates": 160,
+          "tokens": 179200,
+          "online_ppl": 4.438023622754436,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.2028884811375926,
+            "perplexity": 9.05111976627234
+          }
+        },
+        {
+          "epoch": 25,
+          "updates": 200,
+          "tokens": 224000,
+          "online_ppl": 3.641939432006811,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.375508343072365,
+            "perplexity": 10.756479778484874
+          }
+        },
+        {
+          "epoch": 30,
+          "updates": 240,
+          "tokens": 268800,
+          "online_ppl": 2.668797889286886,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.434664002177158,
+            "perplexity": 11.41198366745291
+          }
+        }
+      ],
+      "generation": "time traveller the time traveller the time traveller t"
+    },
+    "lstm_1l_10k": {
+      "parameters": 25884,
+      "updates": 240,
+      "epochs": 30,
+      "training_seconds": 1.0390670999999934,
+      "clipped": 0,
+      "train_chars": 10000,
+      "batch_size": 32,
+      "num_steps": 35,
+      "lr": 0.008,
+      "trace": [
+        {
+          "epoch": 1,
+          "updates": 8,
+          "tokens": 8960,
+          "online_ppl": 22.31811974962168,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.8671574199863494,
+            "perplexity": 17.58695475278954
+          }
+        },
+        {
+          "epoch": 5,
+          "updates": 40,
+          "tokens": 44800,
+          "online_ppl": 15.216440208170122,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.6345543169744734,
+            "perplexity": 13.937099550076208
+          }
+        },
+        {
+          "epoch": 10,
+          "updates": 80,
+          "tokens": 89600,
+          "online_ppl": 9.73978467726491,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.3331107800704074,
+            "perplexity": 10.309963729912063
+          }
+        },
+        {
+          "epoch": 15,
+          "updates": 120,
+          "tokens": 134400,
+          "online_ppl": 8.13652525996646,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.2462862860007697,
+            "perplexity": 9.452566443914957
+          }
+        },
+        {
+          "epoch": 20,
+          "updates": 160,
+          "tokens": 179200,
+          "online_ppl": 7.021371021802241,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.204721260643196,
+            "perplexity": 9.06772368409505
+          }
+        },
+        {
+          "epoch": 25,
+          "updates": 200,
+          "tokens": 224000,
+          "online_ppl": 6.164902201385709,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.197597136057071,
+            "perplexity": 9.00335365316524
+          }
+        },
+        {
+          "epoch": 30,
+          "updates": 240,
+          "tokens": 268800,
+          "online_ppl": 5.498078550542051,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.2174068805812874,
+            "perplexity": 9.183486086960604
+          }
+        }
+      ],
+      "generation": "time traveller the the real dimension a mone the the r"
+    },
+    "lstm_2l_20k": {
+      "parameters": 59164,
+      "updates": 240,
+      "epochs": 15,
+      "training_seconds": 1.9316559999999985,
+      "clipped": 0,
+      "train_chars": 20000,
+      "batch_size": 32,
+      "num_steps": 35,
+      "lr": 0.008,
+      "trace": [
+        {
+          "epoch": 1,
+          "updates": 17,
+          "tokens": 19040,
+          "online_ppl": 19.35735452700098,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.837988568210888,
+            "perplexity": 17.081372943023663
+          }
+        },
+        {
+          "epoch": 5,
+          "updates": 85,
+          "tokens": 95200,
+          "online_ppl": 12.84787547085892,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.462106407702307,
+            "perplexity": 11.729492630256313
+          }
+        },
+        {
+          "epoch": 10,
+          "updates": 170,
+          "tokens": 190400,
+          "online_ppl": 8.759599106058849,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.1872979622357844,
+            "perplexity": 8.91110242010454
+          }
+        },
+        {
+          "epoch": 15,
+          "updates": 240,
+          "tokens": 268800,
+          "online_ppl": 7.142482038647265,
+          "validation": {
+            "tokens": 2999,
+            "nll": 2.0387632516909933,
+            "perplexity": 7.681103730104857
+          }
+        }
+      ],
+      "generation": "time traveller the the the the the the the the the the"
+    }
+  },
+  "stack": {
+    "output": [
+      5,
+      2,
+      3
+    ],
+    "state": [
+      2,
+      2,
+      3
+    ],
+    "segmented": true,
+    "forward_diff": 2.220446049250313e-16,
+    "grad_diff": 2.220446049250313e-16
+  },
+  "mixture": {
+    "A_only": {
+      "train_chars": 128,
+      "transitions": 124,
+      "held_a": 1.5033361401702985,
+      "held_b": 10.035551895143593
+    },
+    "mixed": {
+      "train_chars": 128,
+      "transitions": 124,
+      "held_a": 2.17667471487942,
+      "held_b": 1.6923145823108965
+    }
+  },
+  "held_intervals": [
+    [
+      20000,
+      23000
+    ],
+    [
+      23000,
+      26000
+    ]
+  ]
+}
