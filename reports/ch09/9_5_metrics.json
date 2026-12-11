@@ -1,0 +1,205 @@
+{
+  "summary": {
+    "句对": [
+      8192,
+      512,
+      512
+    ],
+    "训练词表大小": [
+      1548,
+      2082
+    ],
+    "首批形状": [
+      64,
+      10
+    ]
+  },
+  "archive_sha1": "94646ad1522d915e7b0f9296181140edcf86a4f5",
+  "scanned": 30000,
+  "sweep": [
+    {
+      "examples": 128,
+      "min_frequency": 1,
+      "source_vocab": 245,
+      "target_vocab": 286
+    },
+    {
+      "examples": 128,
+      "min_frequency": 2,
+      "source_vocab": 66,
+      "target_vocab": 68
+    },
+    {
+      "examples": 512,
+      "min_frequency": 1,
+      "source_vocab": 612,
+      "target_vocab": 766
+    },
+    {
+      "examples": 512,
+      "min_frequency": 2,
+      "source_vocab": 222,
+      "target_vocab": 231
+    },
+    {
+      "examples": 2048,
+      "min_frequency": 1,
+      "source_vocab": 1396,
+      "target_vocab": 1989
+    },
+    {
+      "examples": 2048,
+      "min_frequency": 2,
+      "source_vocab": 649,
+      "target_vocab": 703
+    },
+    {
+      "examples": 8192,
+      "min_frequency": 1,
+      "source_vocab": 2749,
+      "target_vocab": 4512
+    },
+    {
+      "examples": 8192,
+      "min_frequency": 2,
+      "source_vocab": 1548,
+      "target_vocab": 2082
+    }
+  ],
+  "folds": {
+    "train": {
+      "rows": 8192,
+      "source_width": 10,
+      "target_width": 10,
+      "source_length_bins": [
+        0,
+        0,
+        0,
+        9,
+        970,
+        3153,
+        3301,
+        738,
+        18,
+        3,
+        0
+      ],
+      "target_length_bins": [
+        0,
+        0,
+        0,
+        62,
+        577,
+        1988,
+        2621,
+        1802,
+        767,
+        263,
+        112
+      ],
+      "source_unk_rate": 0.02679906226694584,
+      "target_unk_rate": 0.048217155039310455,
+      "source_pad": 37105,
+      "target_pad": 31523
+    },
+    "validation": {
+      "rows": 512,
+      "source_width": 10,
+      "target_width": 10,
+      "source_length_bins": [
+        0,
+        0,
+        0,
+        3,
+        75,
+        192,
+        193,
+        48,
+        1,
+        0,
+        0
+      ],
+      "target_length_bins": [
+        0,
+        0,
+        0,
+        6,
+        46,
+        129,
+        153,
+        115,
+        41,
+        16,
+        6
+      ],
+      "source_unk_rate": 0.06026704981923103,
+      "target_unk_rate": 0.08897485584020615,
+      "source_pad": 2349,
+      "target_pad": 2018
+    },
+    "test": {
+      "rows": 512,
+      "source_width": 10,
+      "target_width": 10,
+      "source_length_bins": [
+        0,
+        0,
+        0,
+        1,
+        47,
+        196,
+        218,
+        48,
+        2,
+        0,
+        0
+      ],
+      "target_length_bins": [
+        0,
+        0,
+        0,
+        2,
+        29,
+        139,
+        162,
+        106,
+        45,
+        19,
+        10
+      ],
+      "source_unk_rate": 0.05828329175710678,
+      "target_unk_rate": 0.08918406069278717,
+      "source_pad": 2289,
+      "target_pad": 1958
+    }
+  },
+  "first_batch": [
+    [
+      64,
+      10
+    ],
+    [
+      64
+    ],
+    [
+      64,
+      10
+    ],
+    [
+      64
+    ]
+  ],
+  "disjoint_sources": true,
+  "tokenization": [
+    "j'aime",
+    "les",
+    "chats",
+    "!"
+  ],
+  "example_truncated_tokens": [
+    "j'aime",
+    "les",
+    "<eos>"
+  ],
+  "example_valid_length": 3
+}

@@ -1,0 +1,506 @@
+{
+  "summary": {
+    "玩具最优概率": 0.32400000000000007,
+    "翻译束宽对照": [
+      {
+        "width": 1,
+        "alpha": 0.0,
+        "scores": {
+          "rows": 64,
+          "mean_sentence_bleu2": 0.09402839339586276,
+          "exact_match": 0.0,
+          "eos_rate": 0.984375
+        },
+        "mean_decoder_calls": 5.71875
+      },
+      {
+        "width": 2,
+        "alpha": 0.0,
+        "scores": {
+          "rows": 64,
+          "mean_sentence_bleu2": 0.10305612207818524,
+          "exact_match": 0.0,
+          "eos_rate": 0.984375
+        },
+        "mean_decoder_calls": 10.796875
+      },
+      {
+        "width": 4,
+        "alpha": 0.0,
+        "scores": {
+          "rows": 64,
+          "mean_sentence_bleu2": 0.09851837448942177,
+          "exact_match": 0.0,
+          "eos_rate": 0.984375
+        },
+        "mean_decoder_calls": 21.046875
+      },
+      {
+        "width": 8,
+        "alpha": 0.0,
+        "scores": {
+          "rows": 64,
+          "mean_sentence_bleu2": 0.10880020271561311,
+          "exact_match": 0.0,
+          "eos_rate": 1.0
+        },
+        "mean_decoder_calls": 42.203125
+      },
+      {
+        "width": 4,
+        "alpha": 0.75,
+        "scores": {
+          "rows": 64,
+          "mean_sentence_bleu2": 0.11441286236743439,
+          "exact_match": 0.0,
+          "eos_rate": 0.984375
+        },
+        "mean_decoder_calls": 21.046875
+      }
+    ]
+  },
+  "toy": {
+    "candidates": 7,
+    "best": [
+      [
+        "B",
+        "C",
+        "EOS"
+      ],
+      0.32400000000000007
+    ],
+    "widths": {
+      "1": {
+        "tokens": [
+          "A",
+          "C",
+          "EOS"
+        ],
+        "probability": 0.19799999999999998,
+        "decoder_calls": 3,
+        "trace": [
+          [
+            [
+              [
+                "A"
+              ],
+              -0.5108256237659907
+            ]
+          ],
+          [
+            [
+              [
+                "A",
+                "C"
+              ],
+              -1.0216512475319814
+            ]
+          ],
+          [
+            [
+              [
+                "A",
+                "C",
+                "EOS"
+              ],
+              -1.6194882482876019
+            ]
+          ]
+        ]
+      },
+      "2": {
+        "tokens": [
+          "B",
+          "C",
+          "EOS"
+        ],
+        "probability": 0.324,
+        "decoder_calls": 5,
+        "trace": [
+          [
+            [
+              [
+                "A"
+              ],
+              -0.5108256237659907
+            ],
+            [
+              [
+                "B"
+              ],
+              -0.916290731874155
+            ]
+          ],
+          [
+            [
+              [
+                "B",
+                "C"
+              ],
+              -1.0216512475319812
+            ],
+            [
+              [
+                "A",
+                "C"
+              ],
+              -1.0216512475319814
+            ]
+          ],
+          [
+            [
+              [
+                "B",
+                "C",
+                "EOS"
+              ],
+              -1.1270117631898076
+            ],
+            [
+              [
+                "A",
+                "C",
+                "EOS"
+              ],
+              -1.6194882482876019
+            ]
+          ]
+        ]
+      },
+      "8": {
+        "tokens": [
+          "B",
+          "C",
+          "EOS"
+        ],
+        "probability": 0.324,
+        "decoder_calls": 7,
+        "trace": [
+          [
+            [
+              [
+                "A"
+              ],
+              -0.5108256237659907
+            ],
+            [
+              [
+                "B"
+              ],
+              -0.916290731874155
+            ]
+          ],
+          [
+            [
+              [
+                "B",
+                "C"
+              ],
+              -1.0216512475319812
+            ],
+            [
+              [
+                "A",
+                "C"
+              ],
+              -1.0216512475319814
+            ],
+            [
+              [
+                "A",
+                "D"
+              ],
+              -1.4271163556401456
+            ],
+            [
+              [
+                "B",
+                "D"
+              ],
+              -3.2188758248682006
+            ]
+          ],
+          [
+            [
+              [
+                "B",
+                "C",
+                "EOS"
+              ],
+              -1.1270117631898076
+            ],
+            [
+              [
+                "A",
+                "C",
+                "EOS"
+              ],
+              -1.6194882482876019
+            ],
+            [
+              [
+                "A",
+                "C",
+                "D"
+              ],
+              -1.8201589437497532
+            ],
+            [
+              [
+                "A",
+                "D",
+                "EOS"
+              ],
+              -1.9379419794061363
+            ],
+            [
+              [
+                "A",
+                "D",
+                "C"
+              ],
+              -2.3434070875143007
+            ],
+            [
+              [
+                "B",
+                "D",
+                "EOS"
+              ],
+              -3.2188758248682006
+            ],
+            [
+              [
+                "B",
+                "C",
+                "D"
+              ],
+              -3.324236340526027
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  "validation_sentences": 64,
+  "weight_sha256": "dca104c08220c404f9b9abd10197bf7b2b4ae79e10de9b7a386320b29136ed37",
+  "weight_source": "checkpoint",
+  "max_steps": 10,
+  "translation": [
+    {
+      "width": 1,
+      "alpha": 0.0,
+      "scores": {
+        "rows": 64,
+        "mean_sentence_bleu2": 0.09402839339586276,
+        "exact_match": 0.0,
+        "eos_rate": 0.984375
+      },
+      "milliseconds_per_sentence": 1.0101812499999987,
+      "timing_runs": [
+        0.9946328125000001,
+        1.0359765624999988,
+        1.0101812499999987
+      ],
+      "mean_decoder_calls": 5.71875,
+      "examples": [
+        {
+          "prompt": "it is very cold .",
+          "prediction": "il est pas .",
+          "log_probability": -5.846646467456594,
+          "ended": true
+        },
+        {
+          "prompt": "come with me !",
+          "prediction": "quel <unk> !",
+          "log_probability": -2.754676304757595,
+          "ended": true
+        },
+        {
+          "prompt": "he is at home .",
+          "prediction": "il est en train de toi .",
+          "log_probability": -7.269916059449315,
+          "ended": true
+        },
+        {
+          "prompt": "you are right .",
+          "prediction": "vous êtes <unk> .",
+          "log_probability": -4.193251021904871,
+          "ended": true
+        }
+      ]
+    },
+    {
+      "width": 2,
+      "alpha": 0.0,
+      "scores": {
+        "rows": 64,
+        "mean_sentence_bleu2": 0.10305612207818524,
+        "exact_match": 0.0,
+        "eos_rate": 0.984375
+      },
+      "milliseconds_per_sentence": 1.6503468749999999,
+      "timing_runs": [
+        1.759357812500001,
+        1.6503468749999999,
+        1.634667187500001
+      ],
+      "mean_decoder_calls": 10.796875,
+      "examples": [
+        {
+          "prompt": "it is very cold .",
+          "prediction": "il est pas .",
+          "log_probability": -5.846646467456594,
+          "ended": true
+        },
+        {
+          "prompt": "come with me !",
+          "prediction": "quel <unk> !",
+          "log_probability": -2.754676304757595,
+          "ended": true
+        },
+        {
+          "prompt": "he is at home .",
+          "prediction": "il <unk> .",
+          "log_probability": -4.051964556332678,
+          "ended": true
+        },
+        {
+          "prompt": "you are right .",
+          "prediction": "vous êtes <unk> .",
+          "log_probability": -4.193251021904871,
+          "ended": true
+        }
+      ]
+    },
+    {
+      "width": 4,
+      "alpha": 0.0,
+      "scores": {
+        "rows": 64,
+        "mean_sentence_bleu2": 0.09851837448942177,
+        "exact_match": 0.0,
+        "eos_rate": 0.984375
+      },
+      "milliseconds_per_sentence": 3.2095312500000013,
+      "timing_runs": [
+        3.2048328125000025,
+        3.232775,
+        3.2095312500000013
+      ],
+      "mean_decoder_calls": 21.046875,
+      "examples": [
+        {
+          "prompt": "it is very cold .",
+          "prediction": "ce n'est pas <unk> .",
+          "log_probability": -4.207614227663726,
+          "ended": true
+        },
+        {
+          "prompt": "come with me !",
+          "prediction": "quel <unk> !",
+          "log_probability": -2.754676304757595,
+          "ended": true
+        },
+        {
+          "prompt": "he is at home .",
+          "prediction": "il <unk> .",
+          "log_probability": -4.051964556332678,
+          "ended": true
+        },
+        {
+          "prompt": "you are right .",
+          "prediction": "vous êtes <unk> .",
+          "log_probability": -4.193251021904871,
+          "ended": true
+        }
+      ]
+    },
+    {
+      "width": 8,
+      "alpha": 0.0,
+      "scores": {
+        "rows": 64,
+        "mean_sentence_bleu2": 0.10880020271561311,
+        "exact_match": 0.0,
+        "eos_rate": 1.0
+      },
+      "milliseconds_per_sentence": 6.159879687499995,
+      "timing_runs": [
+        6.1128859375,
+        6.159879687499995,
+        6.260495312500003
+      ],
+      "mean_decoder_calls": 42.203125,
+      "examples": [
+        {
+          "prompt": "it is very cold .",
+          "prediction": "ce n'est pas <unk> .",
+          "log_probability": -4.207614227663726,
+          "ended": true
+        },
+        {
+          "prompt": "come with me !",
+          "prediction": "quel <unk> !",
+          "log_probability": -2.754676304757595,
+          "ended": true
+        },
+        {
+          "prompt": "he is at home .",
+          "prediction": "il <unk> .",
+          "log_probability": -4.051964556332678,
+          "ended": true
+        },
+        {
+          "prompt": "you are right .",
+          "prediction": "vous êtes <unk> .",
+          "log_probability": -4.193251021904871,
+          "ended": true
+        }
+      ]
+    },
+    {
+      "width": 4,
+      "alpha": 0.75,
+      "scores": {
+        "rows": 64,
+        "mean_sentence_bleu2": 0.11441286236743439,
+        "exact_match": 0.0,
+        "eos_rate": 0.984375
+      },
+      "milliseconds_per_sentence": 3.3684546875000083,
+      "timing_runs": [
+        3.049557812500006,
+        3.3684546875000083,
+        3.4666515625000063
+      ],
+      "mean_decoder_calls": 21.046875,
+      "examples": [
+        {
+          "prompt": "it is very cold .",
+          "prediction": "ce n'est pas <unk> .",
+          "log_probability": -4.207614227663726,
+          "ended": true
+        },
+        {
+          "prompt": "come with me !",
+          "prediction": "quel <unk> !",
+          "log_probability": -2.754676304757595,
+          "ended": true
+        },
+        {
+          "prompt": "he is at home .",
+          "prediction": "il <unk> .",
+          "log_probability": -4.051964556332678,
+          "ended": true
+        },
+        {
+          "prompt": "you are right .",
+          "prediction": "vous êtes <unk> .",
+          "log_probability": -4.193251021904871,
+          "ended": true
+        }
+      ]
+    }
+  ]
+}

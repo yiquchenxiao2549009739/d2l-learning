@@ -65,6 +65,11 @@ __pycache__/
 !output/pdf/9.1-门控循环单元（GRU）-实验手册.pdf
 !output/pdf/9.2-长短期记忆网络（LSTM）-实验手册.pdf
 !output/pdf/9.3-深度循环神经网络-实验手册.pdf
+!output/pdf/9.4-双向循环神经网络-实验手册.pdf
+!output/pdf/9.5-机器翻译与数据集-实验手册.pdf
+!output/pdf/9.6-编码器-解码器架构-实验手册.pdf
+!output/pdf/9.7-序列到序列学习（seq2seq）-实验手册.pdf
+!output/pdf/9.8-束搜索-实验手册.pdf
 
 # Downloaded data and generated training output
 data/

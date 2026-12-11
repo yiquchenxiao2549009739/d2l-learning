@@ -1,0 +1,96 @@
+{
+  "summary": {
+    "HMM 填空后验": [
+      0.5522892637145692,
+      0.4477107362854307
+    ],
+    "单向/双向测试准确率": [
+      0.5,
+      1.0
+    ]
+  },
+  "hmm": {
+    "left": [
+      0.25726,
+      0.14254
+    ],
+    "right": [
+      0.12990000000000002,
+      0.23140000000000008
+    ],
+    "forward_only": [
+      0.6504302151075537,
+      0.3495697848924463
+    ],
+    "posterior": [
+      0.5522892637145692,
+      0.4477107362854307
+    ],
+    "enumeration": [
+      0.5522892637145692,
+      0.44771073628543073
+    ]
+  },
+  "directions": {
+    "output": [
+      6,
+      2,
+      8
+    ],
+    "end": [
+      2,
+      2,
+      4
+    ],
+    "maximum_error": 0.0,
+    "future_delta": [
+      0.0,
+      0.03414706857082274
+    ],
+    "uneven_shape": [
+      6,
+      2,
+      10
+    ],
+    "deep_output": [
+      6,
+      2,
+      8
+    ],
+    "deep_end": [
+      4,
+      2,
+      4
+    ],
+    "layer_2_input": [
+      4,
+      8
+    ]
+  },
+  "tags": {
+    "forward": {
+      "parameters": 426,
+      "validation_accuracy": 0.5,
+      "test_accuracy": 0.5
+    },
+    "both": {
+      "parameters": 850,
+      "validation_accuracy": 1.0,
+      "test_accuracy": 1.0
+    },
+    "forward_wide": {
+      "parameters": 1234,
+      "validation_accuracy": 0.5,
+      "test_accuracy": null
+    }
+  },
+  "leakage": {
+    "causal_expected_accuracy": 0.5,
+    "causal_ppl": 2.0,
+    "future_copy_accuracy": 1.0
+  },
+  "train": 512,
+  "validation": 128,
+  "test": 128,
+  "updates": 120
+}

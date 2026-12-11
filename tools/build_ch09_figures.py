@@ -45,6 +45,107 @@ def record(section):
     return json.loads((REPORTS / f"9_{section}_metrics.json").read_text(encoding="utf-8"))
 
 
+def bidirectional_figures():
+    result = record(4)
+    fig, ax = axes("填空概率")
+    for offset, key, color, label in [(-.18, "forward_only", GREY, "左侧"),
+                                      (.18, "posterior", TEAL, "左右两侧")]:
+        ax.bar([offset, 1+offset], result["hmm"][key], width=.32, color=color, label=label)
+    ax.set_xticks([0, 1], ["词元 0", "词元 1"])
+    ax.set_ylim(0, 1)
+    ax.legend(frameon=False)
+    save(fig, "9_4_hmm")
+
+    fig, ax = axes("验证准确率")
+    labels = ["单向 8", "双向 8+8", "单向 16"]
+    rows = result["tags"]
+    heights = [rows[k]["validation_accuracy"] for k in ("forward", "both", "forward_wide")]
+    bars = ax.bar(labels, heights, width=.55, color=[GREY, TEAL, BLUE])
+    ax.bar_label(bars, fmt="%.2f", padding=3)
+    ax.set_ylim(0, 1.14)
+    save(fig, "9_4_tags")
+
+
+def translation_data_figures():
+    result = record(5)
+    fig, ax = axes("词表大小（含保留词元）", "训练句对数")
+    for freq, style in [(1, "--"), (2, "-")]:
+        rows = [item for item in result["sweep"] if item["min_frequency"] == freq]
+        for label, key, color in [("源", "source_vocab", BLUE), ("目标", "target_vocab", GOLD)]:
+            ax.plot([r["examples"] for r in rows], [r[key] for r in rows], "o"+style,
+                    color=color, label=f"{label}，阈值 {freq}")
+    ax.set_xscale("log", base=2)
+    ax.set_xticks([128, 512, 2048, 8192], ["128", "512", "2048", "8192"])
+    ax.legend(frameon=False)
+    save(fig, "9_5_vocab")
+
+    fig, ax = axes("训练句数", "有效长度（含 EOS）")
+    row = result["folds"]["train"]
+    for offset, label, key, color in [(-.18, "源", "source_length_bins", BLUE),
+                                      (.18, "目标", "target_length_bins", GOLD)]:
+        ax.bar([i+offset for i in range(3,11)], row[key][3:11], width=.32, color=color, label=label)
+    ax.set_xticks(list(range(3,11)))
+    ax.legend(frameon=False)
+    save(fig, "9_5_lengths")
+
+
+def interface_figure():
+    result = record(6)["interfaces"]
+    fig, ax = axes("每样本解码初态元素数")
+    options = [("direct_gru", "GRU → GRU"), ("gru_to_lstm", "GRU → LSTM"),
+               ("lstm_to_gru", "LSTM → GRU")]
+    values = [sum(layers*width for layers, _, width in result[key]["initial_shapes"]) for key,_ in options]
+    bars = ax.bar([label for _,label in options], values, width=.5, color=[TEAL, BLUE, GOLD])
+    ax.bar_label(bars, fmt="%d", padding=3)
+    ax.set_ylim(0, max(values)+5)
+    save(fig, "9_6_interface")
+
+
+def seq2seq_figures():
+    rows = record(7)["models"]
+    cases = [("gru", "GRU", TEAL), ("no_mask", "无掩码", GREY),
+             ("feedback", "预测反馈", GOLD), ("lstm", "LSTM", BLUE),
+             ("wide_gru", "宽 GRU", "#734b91")]
+    fig, ax = axes("验证困惑度", "参数更新次数")
+    for key, label, color in cases:
+        history = rows[key]["history"]
+        ax.plot([r["step"] for r in history], [r["validation"]["perplexity"] for r in history],
+                "o-", markersize=4, color=color, label=label)
+    ax.set_yscale("log")
+    ax.legend(frameon=False, ncol=2)
+    save(fig, "9_7_ppl")
+
+    fig, ax = axes("平均句级 BLEU-2")
+    values = [rows[key]["generated_validation"]["mean_sentence_bleu2"] for key,_,_ in cases]
+    bars = ax.bar([label for _,label,_ in cases], values, color=[c for _,_,c in cases], width=.55)
+    ax.bar_label(bars, fmt="%.3f", padding=3)
+    ax.set_ylim(0, max(values)+.045)
+    save(fig, "9_7_bleu")
+
+
+def search_figures():
+    result = record(8)
+    fig, ax = axes("返回序列的联合概率")
+    w = result["toy"]["widths"]
+    bars = ax.bar(["贪心", "束宽 2", "无剪枝"], [w[k]["probability"] for k in ("1","2","8")],
+                  color=[GREY, TEAL, BLUE], width=.5)
+    ax.bar_label(bars, fmt="%.3f", padding=3)
+    ax.set_ylim(0, .4)
+    save(fig, "9_8_toy")
+
+    fig, ax = axes("平均句级 BLEU-2", "中位耗时（毫秒 / 句）")
+    for row in result["translation"]:
+        x = row["milliseconds_per_sentence"]
+        y = row["scores"]["mean_sentence_bleu2"]
+        ax.scatter(x, y, color=GOLD if row["alpha"] else TEAL)
+        label = f'{row["width"]} / {row["alpha"]:g}'
+        ax.annotate(label, (x, y), xytext=(5, 5), textcoords="offset points")
+    ax.set_ylim(.085, .13)
+    ax.set_xlim(left=0, right=1.18*max(r["milliseconds_per_sentence"] for r in result["translation"]))
+    ax.set_title("标注为束宽 / 长度指数", loc="left", fontsize=10)
+    save(fig, "9_8_translation")
+
+
 def main():
     font = Path(r"C:\Windows\Fonts\msyh.ttc")
     font_manager.fontManager.addfont(str(font))
@@ -105,6 +206,12 @@ def main():
     ax.set_ylim(0, 12)
     ax.legend(frameon=False)
     save(fig, "9_3_mixture")
+
+    bidirectional_figures()
+    translation_data_figures()
+    interface_figure()
+    seq2seq_figures()
+    search_figures()
 
 
 if __name__ == "__main__":

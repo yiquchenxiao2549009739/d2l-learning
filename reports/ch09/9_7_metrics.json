@@ -1,0 +1,464 @@
+{
+  "summary": {
+    "gru": {
+      "验证 PPL": 12.144791442278969,
+      "验证平均句级 BLEU-2": 0.11632463694690633
+    },
+    "no_mask": {
+      "验证 PPL": 11.92848122459693,
+      "验证平均句级 BLEU-2": 0.1480275102031943
+    },
+    "feedback": {
+      "验证 PPL": 23.85772262277484,
+      "验证平均句级 BLEU-2": 0.1297132115461266
+    },
+    "lstm": {
+      "验证 PPL": 12.35182472314058,
+      "验证平均句级 BLEU-2": 0.1190096963250634
+    },
+    "wide_gru": {
+      "验证 PPL": 10.069023860235234,
+      "验证平均句级 BLEU-2": 0.19413282279892802
+    }
+  },
+  "batch_size": 64,
+  "measured_validation_sources": 128,
+  "training_draws": 20480,
+  "steps": 10,
+  "masked_loss_probe": {
+    "masked_tokens": 3,
+    "unmasked_positions": 6,
+    "masked_ce": 0.6119170506398335,
+    "unmasked_ce": 0.8149635301636252,
+    "pad_gradient": 0.0
+  },
+  "models": {
+    "gru": {
+      "config": {
+        "source_vocab": 1548,
+        "target_vocab": 2082,
+        "embedding": 48,
+        "encoder_hidden": 64,
+        "decoder_hidden": 64,
+        "encoder_layers": 1,
+        "decoder_layers": 1,
+        "encoder_cell": "gru",
+        "decoder_cell": "gru"
+      },
+      "parameters": 365634,
+      "history": [
+        {
+          "step": 1,
+          "train_token_ce": 7.6764829236854535,
+          "objective_positions": 397,
+          "validation": {
+            "tokens": 3102,
+            "ce": 7.3259261602897325,
+            "perplexity": 1519.1802517310407
+          }
+        },
+        {
+          "step": 80,
+          "train_token_ce": 4.065035374750716,
+          "objective_positions": 31089,
+          "validation": {
+            "tokens": 3102,
+            "ce": 3.3592116886534895,
+            "perplexity": 28.76650497636785
+          }
+        },
+        {
+          "step": 160,
+          "train_token_ce": 3.2200866080365182,
+          "objective_positions": 31659,
+          "validation": {
+            "tokens": 3102,
+            "ce": 2.9346252087237064,
+            "perplexity": 18.814450321751877
+          }
+        },
+        {
+          "step": 240,
+          "train_token_ce": 2.7685419913813973,
+          "objective_positions": 31498,
+          "validation": {
+            "tokens": 3102,
+            "ce": 2.667649407451342,
+            "perplexity": 14.406066570051774
+          }
+        },
+        {
+          "step": 320,
+          "train_token_ce": 2.4051518134045806,
+          "objective_positions": 31597,
+          "validation": {
+            "tokens": 3102,
+            "ce": 2.496900389995366,
+            "perplexity": 12.144791442278969
+          }
+        }
+      ],
+      "updates": 320,
+      "learning_rate": 0.008,
+      "mask": true,
+      "feedback": false,
+      "training_seconds": 4.870932300000008,
+      "generated_validation": {
+        "rows": 128,
+        "mean_sentence_bleu2": 0.11632463694690633,
+        "exact_match": 0.0,
+        "eos_rate": 0.9921875
+      },
+      "teacher_test": {
+        "tokens": 3162,
+        "ce": 2.4773149001756702,
+        "perplexity": 11.909243939187608
+      },
+      "generated_test": {
+        "rows": 512,
+        "mean_sentence_bleu2": 0.1254016546166761,
+        "exact_match": 0.0,
+        "eos_rate": 0.984375
+      },
+      "examples": [
+        {
+          "prompt": "it is very cold .",
+          "prediction": "il est pas .",
+          "ended": true,
+          "demonstration_reference": "il fait très froid .",
+          "bleu2": 0.0
+        },
+        {
+          "prompt": "come with me !",
+          "prediction": "quel <unk> !",
+          "ended": true,
+          "demonstration_reference": "viens avec moi !",
+          "bleu2": 0.0
+        },
+        {
+          "prompt": "he is at home .",
+          "prediction": "il est en train de toi .",
+          "ended": true,
+          "demonstration_reference": "il est à la maison .",
+          "bleu2": 0.4182864485683719
+        },
+        {
+          "prompt": "you are right .",
+          "prediction": "vous êtes <unk> .",
+          "ended": true,
+          "demonstration_reference": "tu as raison .",
+          "bleu2": 0.0
+        }
+      ],
+      "weight_sha256": "dca104c08220c404f9b9abd10197bf7b2b4ae79e10de9b7a386320b29136ed37"
+    },
+    "no_mask": {
+      "config": {
+        "source_vocab": 1548,
+        "target_vocab": 2082,
+        "embedding": 48,
+        "encoder_hidden": 64,
+        "decoder_hidden": 64,
+        "encoder_layers": 1,
+        "decoder_layers": 1,
+        "encoder_cell": "gru",
+        "decoder_cell": "gru"
+      },
+      "parameters": 365634,
+      "history": [
+        {
+          "step": 1,
+          "train_token_ce": 7.660887145996094,
+          "objective_positions": 640,
+          "validation": {
+            "tokens": 3102,
+            "ce": 7.543462697956963,
+            "perplexity": 1888.3575290110791
+          }
+        },
+        {
+          "step": 80,
+          "train_token_ce": 2.713335966762108,
+          "objective_positions": 50560,
+          "validation": {
+            "tokens": 3102,
+            "ce": 3.3257748119912556,
+            "perplexity": 27.820545986655183
+          }
+        },
+        {
+          "step": 160,
+          "train_token_ce": 1.930349006652832,
+          "objective_positions": 51200,
+          "validation": {
+            "tokens": 3102,
+            "ce": 2.8576355570750724,
+            "perplexity": 17.42028892443146
+          }
+        },
+        {
+          "step": 240,
+          "train_token_ce": 1.6228522610664369,
+          "objective_positions": 51200,
+          "validation": {
+            "tokens": 3102,
+            "ce": 2.619779762646831,
+            "perplexity": 13.732698798769375
+          }
+        },
+        {
+          "step": 320,
+          "train_token_ce": 1.4202004301548004,
+          "objective_positions": 51200,
+          "validation": {
+            "tokens": 3102,
+            "ce": 2.478928920763066,
+            "perplexity": 11.92848122459693
+          }
+        }
+      ],
+      "updates": 320,
+      "learning_rate": 0.008,
+      "mask": false,
+      "feedback": false,
+      "training_seconds": 4.484080200000008,
+      "generated_validation": {
+        "rows": 128,
+        "mean_sentence_bleu2": 0.1480275102031943,
+        "exact_match": 0.0,
+        "eos_rate": 1.0
+      }
+    },
+    "feedback": {
+      "config": {
+        "source_vocab": 1548,
+        "target_vocab": 2082,
+        "embedding": 48,
+        "encoder_hidden": 64,
+        "decoder_hidden": 64,
+        "encoder_layers": 1,
+        "decoder_layers": 1,
+        "encoder_cell": "gru",
+        "decoder_cell": "gru"
+      },
+      "parameters": 365634,
+      "history": [
+        {
+          "step": 1,
+          "train_token_ce": 7.6642789672544085,
+          "objective_positions": 397,
+          "validation": {
+            "tokens": 3102,
+            "ce": 7.4366818691821805,
+            "perplexity": 1697.1096364411137
+          }
+        },
+        {
+          "step": 80,
+          "train_token_ce": 4.476622555499684,
+          "objective_positions": 31089,
+          "validation": {
+            "tokens": 3102,
+            "ce": 3.910728823516078,
+            "perplexity": 49.93533275900937
+          }
+        },
+        {
+          "step": 160,
+          "train_token_ce": 3.856655745848337,
+          "objective_positions": 31659,
+          "validation": {
+            "tokens": 3102,
+            "ce": 3.5329009006286265,
+            "perplexity": 34.22310157322092
+          }
+        },
+        {
+          "step": 240,
+          "train_token_ce": 3.484702994690387,
+          "objective_positions": 31498,
+          "validation": {
+            "tokens": 3102,
+            "ce": 3.3619117171129513,
+            "perplexity": 28.844280309039622
+          }
+        },
+        {
+          "step": 320,
+          "train_token_ce": 3.1876584978523477,
+          "objective_positions": 31597,
+          "validation": {
+            "tokens": 3102,
+            "ce": 3.1721079646196,
+            "perplexity": 23.85772262277484
+          }
+        }
+      ],
+      "updates": 320,
+      "learning_rate": 0.008,
+      "mask": true,
+      "feedback": true,
+      "training_seconds": 9.12573549999997,
+      "generated_validation": {
+        "rows": 128,
+        "mean_sentence_bleu2": 0.1297132115461266,
+        "exact_match": 0.0,
+        "eos_rate": 1.0
+      }
+    },
+    "lstm": {
+      "config": {
+        "source_vocab": 1548,
+        "target_vocab": 2082,
+        "embedding": 48,
+        "encoder_hidden": 64,
+        "decoder_hidden": 64,
+        "encoder_layers": 1,
+        "decoder_layers": 1,
+        "encoder_cell": "lstm",
+        "decoder_cell": "lstm"
+      },
+      "parameters": 384322,
+      "history": [
+        {
+          "step": 1,
+          "train_token_ce": 7.644416866734887,
+          "objective_positions": 397,
+          "validation": {
+            "tokens": 3102,
+            "ce": 7.495480407675491,
+            "perplexity": 1799.889238232188
+          }
+        },
+        {
+          "step": 80,
+          "train_token_ce": 4.2255138002237524,
+          "objective_positions": 31089,
+          "validation": {
+            "tokens": 3102,
+            "ce": 3.4513635592334584,
+            "perplexity": 31.543374257094683
+          }
+        },
+        {
+          "step": 160,
+          "train_token_ce": 3.292350374547917,
+          "objective_positions": 31659,
+          "validation": {
+            "tokens": 3102,
+            "ce": 2.969281804707648,
+            "perplexity": 19.47792561694481
+          }
+        },
+        {
+          "step": 240,
+          "train_token_ce": 2.8137164517079953,
+          "objective_positions": 31498,
+          "validation": {
+            "tokens": 3102,
+            "ce": 2.694797990554229,
+            "perplexity": 14.802528200720127
+          }
+        },
+        {
+          "step": 320,
+          "train_token_ce": 2.469907510287023,
+          "objective_positions": 31597,
+          "validation": {
+            "tokens": 3102,
+            "ce": 2.513803803021488,
+            "perplexity": 12.35182472314058
+          }
+        }
+      ],
+      "updates": 320,
+      "learning_rate": 0.008,
+      "mask": true,
+      "feedback": false,
+      "training_seconds": 4.608198600000005,
+      "generated_validation": {
+        "rows": 128,
+        "mean_sentence_bleu2": 0.1190096963250634,
+        "exact_match": 0.0,
+        "eos_rate": 1.0
+      }
+    },
+    "wide_gru": {
+      "config": {
+        "source_vocab": 1548,
+        "target_vocab": 2082,
+        "embedding": 48,
+        "encoder_hidden": 96,
+        "decoder_hidden": 96,
+        "encoder_layers": 1,
+        "decoder_layers": 1,
+        "encoder_cell": "gru",
+        "decoder_cell": "gru"
+      },
+      "parameters": 487938,
+      "history": [
+        {
+          "step": 1,
+          "train_token_ce": 7.638273378463476,
+          "objective_positions": 397,
+          "validation": {
+            "tokens": 3102,
+            "ce": 7.05990134263177,
+            "perplexity": 1164.3302903440483
+          }
+        },
+        {
+          "step": 80,
+          "train_token_ce": 4.00476290960403,
+          "objective_positions": 31089,
+          "validation": {
+            "tokens": 3102,
+            "ce": 3.2981358816514548,
+            "perplexity": 27.062144831069837
+          }
+        },
+        {
+          "step": 160,
+          "train_token_ce": 2.9944837571335117,
+          "objective_positions": 31659,
+          "validation": {
+            "tokens": 3102,
+            "ce": 2.7032464997065904,
+            "perplexity": 14.928117268881328
+          }
+        },
+        {
+          "step": 240,
+          "train_token_ce": 2.4313762504204135,
+          "objective_positions": 31498,
+          "validation": {
+            "tokens": 3102,
+            "ce": 2.4444883286299666,
+            "perplexity": 11.524651255863676
+          }
+        },
+        {
+          "step": 320,
+          "train_token_ce": 2.021060760456516,
+          "objective_positions": 31597,
+          "validation": {
+            "tokens": 3102,
+            "ce": 2.3094637666034514,
+            "perplexity": 10.069023860235234
+          }
+        }
+      ],
+      "updates": 320,
+      "learning_rate": 0.008,
+      "mask": true,
+      "feedback": false,
+      "training_seconds": 5.7392683000000275,
+      "generated_validation": {
+        "rows": 128,
+        "mean_sentence_bleu2": 0.19413282279892802,
+        "exact_match": 0.0,
+        "eos_rate": 1.0
+      }
+    }
+  }
+}

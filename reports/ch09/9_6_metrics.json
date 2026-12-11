@@ -1,0 +1,121 @@
+{
+  "summary": {
+    "direct_gru": [
+      [
+        1,
+        3,
+        8
+      ]
+    ],
+    "gru_to_lstm": [
+      [
+        2,
+        3,
+        6
+      ],
+      [
+        2,
+        3,
+        6
+      ]
+    ],
+    "lstm_to_gru": [
+      [
+        1,
+        3,
+        5
+      ]
+    ]
+  },
+  "interfaces": {
+    "direct_gru": {
+      "memory_shape": [
+        3,
+        6,
+        8
+      ],
+      "context_shape": [
+        3,
+        8
+      ],
+      "initial_shapes": [
+        [
+          1,
+          3,
+          8
+        ]
+      ],
+      "logits_shape": [
+        3,
+        4,
+        13
+      ],
+      "valid_tokens": 9,
+      "loss": 2.7259832951343097,
+      "encoder_gradient_norm": 0.01787497220531082,
+      "extra_pad_invariant": true,
+      "segmented_decode": true
+    },
+    "gru_to_lstm": {
+      "memory_shape": [
+        3,
+        6,
+        8
+      ],
+      "context_shape": [
+        3,
+        8
+      ],
+      "initial_shapes": [
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          2,
+          3,
+          6
+        ]
+      ],
+      "logits_shape": [
+        3,
+        4,
+        13
+      ],
+      "valid_tokens": 9,
+      "loss": 2.4214298345121756,
+      "encoder_gradient_norm": 0.0024682359395340175,
+      "extra_pad_invariant": true,
+      "segmented_decode": true
+    },
+    "lstm_to_gru": {
+      "memory_shape": [
+        3,
+        6,
+        8
+      ],
+      "context_shape": [
+        3,
+        8
+      ],
+      "initial_shapes": [
+        [
+          1,
+          3,
+          5
+        ]
+      ],
+      "logits_shape": [
+        3,
+        4,
+        13
+      ],
+      "valid_tokens": 9,
+      "loss": 2.5279733830815925,
+      "encoder_gradient_norm": 0.015171718470253732,
+      "extra_pad_invariant": true,
+      "segmented_decode": true
+    }
+  }
+}
