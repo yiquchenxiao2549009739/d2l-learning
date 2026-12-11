@@ -31,9 +31,10 @@ def config_for(corpus, **kwargs):
     return Config(*(len(vocab) for vocab in corpus.vocabs), **kwargs)
 
 
-def train(corpus, config, *, updates=UPDATES, mask=True, feedback=False, lr=.008, track=True):
+def train(corpus, config, *, updates=UPDATES, mask=True, feedback=False, lr=.008, track=True,
+          model_factory=Seq2Seq):
     torch.manual_seed(9701)
-    model = Seq2Seq(config)
+    model = model_factory(config)
     fold = corpus.folds[0]
     optimizer = torch.optim.Adam(model.parameters(), lr=lr, foreach=False)
     generator = torch.Generator().manual_seed(9702)

@@ -7,7 +7,7 @@ import torch
 from lessons.ch09.recurrent_lab import REPORT, scratch
 
 
-def run(section, experiment, summary, *, uses_corpus=False):
+def run(section, experiment, summary, *, uses_corpus=False, report_dir=REPORT):
     parser = argparse.ArgumentParser(description=summary)
     parser.add_argument('--guided', action='store_true', help='显示中文标题和主要结果')
     parser.add_argument('--record', action='store_true', help='保存正式实验 JSON')
@@ -21,8 +21,8 @@ def run(section, experiment, summary, *, uses_corpus=False):
     result = experiment(args)
     body = json.dumps(result, ensure_ascii=False, indent=2, allow_nan=False)
     if args.record:
-        REPORT.mkdir(parents=True, exist_ok=True)
-        scratch.save(REPORT / f'{section.replace(".", "_")}_metrics.json', body)
+        report_dir.mkdir(parents=True, exist_ok=True)
+        scratch.save(report_dir / f'{section.replace(".", "_")}_metrics.json', body)
     if args.guided:
         print(f'{section} {summary}')
         print(json.dumps(result.pop('summary'), ensure_ascii=False, indent=2))

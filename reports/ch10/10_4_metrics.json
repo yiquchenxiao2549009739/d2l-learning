@@ -1,0 +1,412 @@
+{
+  "summary": {
+    "additive_gru": [
+      10.476221893469626,
+      0.15532730225099545
+    ],
+    "fixed_gru": [
+      12.144791442278969,
+      0.11632463694690633
+    ],
+    "additive_lstm": [
+      11.040891607650972,
+      0.11765533579342294
+    ],
+    "dot_gru": [
+      11.788822434450752,
+      0.13252095712398146
+    ]
+  },
+  "models": {
+    "additive_gru": {
+      "updates": 320,
+      "parameters": 373890,
+      "learning_rate": 0.008,
+      "training_seconds": 7.179279199999996,
+      "history": [
+        {
+          "step": 1,
+          "train_token_ce": 7.659418293450882,
+          "objective_positions": 397,
+          "validation": {
+            "tokens": 3102,
+            "ce": 7.3887472736843165,
+            "perplexity": 1617.6783348530178
+          }
+        },
+        {
+          "step": 80,
+          "train_token_ce": 4.048011240630478,
+          "objective_positions": 31089,
+          "validation": {
+            "tokens": 3102,
+            "ce": 3.2345501563381487,
+            "perplexity": 25.39494545375564
+          }
+        },
+        {
+          "step": 160,
+          "train_token_ce": 3.002998443866673,
+          "objective_positions": 31659,
+          "validation": {
+            "tokens": 3102,
+            "ce": 2.7224504973794628,
+            "perplexity": 15.217567200529773
+          }
+        },
+        {
+          "step": 240,
+          "train_token_ce": 2.498988224760798,
+          "objective_positions": 31498,
+          "validation": {
+            "tokens": 3102,
+            "ce": 2.500263403493462,
+            "perplexity": 12.185703294828159
+          }
+        },
+        {
+          "step": 320,
+          "train_token_ce": 2.1423465846954173,
+          "objective_positions": 31597,
+          "validation": {
+            "tokens": 3102,
+            "ce": 2.3491081075465425,
+            "perplexity": 10.476221893469626
+          }
+        }
+      ],
+      "generated_validation": {
+        "rows": 128,
+        "mean_sentence_bleu2": 0.15532730225099545,
+        "exact_match": 0.0,
+        "eos_rate": 1.0
+      },
+      "teacher_test": {
+        "tokens": 3162,
+        "ce": 2.3233071218028543,
+        "perplexity": 10.209382207775928
+      },
+      "generated_test": {
+        "rows": 512,
+        "mean_sentence_bleu2": 0.16316464311636686,
+        "exact_match": 0.001953125,
+        "eos_rate": 0.998046875
+      },
+      "examples": [
+        {
+          "prompt": "it is very cold .",
+          "prediction": "ce n'est pas <unk> .",
+          "ended": true,
+          "demonstration_reference": "il fait très froid .",
+          "bleu2": 0.0
+        },
+        {
+          "prompt": "come with me !",
+          "prediction": "venez !",
+          "ended": true,
+          "demonstration_reference": "viens avec moi !",
+          "bleu2": 0.0
+        },
+        {
+          "prompt": "he is at home .",
+          "prediction": "il est en train de <unk> .",
+          "ended": true,
+          "demonstration_reference": "il est à la maison .",
+          "bleu2": 0.4182864485683719
+        },
+        {
+          "prompt": "you are right .",
+          "prediction": "vous êtes l'air parfaites .",
+          "ended": true,
+          "demonstration_reference": "tu as raison .",
+          "bleu2": 0.0
+        }
+      ]
+    },
+    "fixed_gru": {
+      "updates": 320,
+      "parameters": 365634,
+      "learning_rate": 0.008,
+      "training_seconds": 4.602733200000003,
+      "history": [
+        {
+          "step": 1,
+          "train_token_ce": 7.6764829236854535,
+          "objective_positions": 397,
+          "validation": {
+            "tokens": 3102,
+            "ce": 7.3259261602897325,
+            "perplexity": 1519.1802517310407
+          }
+        },
+        {
+          "step": 80,
+          "train_token_ce": 4.065035374750716,
+          "objective_positions": 31089,
+          "validation": {
+            "tokens": 3102,
+            "ce": 3.3592116886534895,
+            "perplexity": 28.76650497636785
+          }
+        },
+        {
+          "step": 160,
+          "train_token_ce": 3.2200866080365182,
+          "objective_positions": 31659,
+          "validation": {
+            "tokens": 3102,
+            "ce": 2.9346252087237064,
+            "perplexity": 18.814450321751877
+          }
+        },
+        {
+          "step": 240,
+          "train_token_ce": 2.7685419913813973,
+          "objective_positions": 31498,
+          "validation": {
+            "tokens": 3102,
+            "ce": 2.667649407451342,
+            "perplexity": 14.406066570051774
+          }
+        },
+        {
+          "step": 320,
+          "train_token_ce": 2.4051518134045806,
+          "objective_positions": 31597,
+          "validation": {
+            "tokens": 3102,
+            "ce": 2.496900389995366,
+            "perplexity": 12.144791442278969
+          }
+        }
+      ],
+      "generated_validation": {
+        "rows": 128,
+        "mean_sentence_bleu2": 0.11632463694690633,
+        "exact_match": 0.0,
+        "eos_rate": 0.9921875
+      }
+    },
+    "additive_lstm": {
+      "updates": 320,
+      "parameters": 392578,
+      "learning_rate": 0.008,
+      "training_seconds": 8.083739900000012,
+      "history": [
+        {
+          "step": 1,
+          "train_token_ce": 7.639122028494962,
+          "objective_positions": 397,
+          "validation": {
+            "tokens": 3102,
+            "ce": 7.509428928161267,
+            "perplexity": 1825.1709414192767
+          }
+        },
+        {
+          "step": 80,
+          "train_token_ce": 4.197827084043241,
+          "objective_positions": 31089,
+          "validation": {
+            "tokens": 3102,
+            "ce": 3.385531850356121,
+            "perplexity": 29.533696046630347
+          }
+        },
+        {
+          "step": 160,
+          "train_token_ce": 3.1531992215570117,
+          "objective_positions": 31659,
+          "validation": {
+            "tokens": 3102,
+            "ce": 2.8282225932865894,
+            "perplexity": 16.91536859969309
+          }
+        },
+        {
+          "step": 240,
+          "train_token_ce": 2.65247773939454,
+          "objective_positions": 31498,
+          "validation": {
+            "tokens": 3102,
+            "ce": 2.5648174470351788,
+            "perplexity": 12.998285277554718
+          }
+        },
+        {
+          "step": 320,
+          "train_token_ce": 2.319176489263221,
+          "objective_positions": 31597,
+          "validation": {
+            "tokens": 3102,
+            "ce": 2.4016057991504978,
+            "perplexity": 11.040891607650972
+          }
+        }
+      ],
+      "generated_validation": {
+        "rows": 128,
+        "mean_sentence_bleu2": 0.11765533579342294,
+        "exact_match": 0.0,
+        "eos_rate": 1.0
+      }
+    },
+    "dot_gru": {
+      "updates": 320,
+      "parameters": 365634,
+      "learning_rate": 0.008,
+      "training_seconds": 6.333051800000014,
+      "history": [
+        {
+          "step": 1,
+          "train_token_ce": 7.6598155600598234,
+          "objective_positions": 397,
+          "validation": {
+            "tokens": 3102,
+            "ce": 7.381837590289531,
+            "perplexity": 1606.539217928744
+          }
+        },
+        {
+          "step": 80,
+          "train_token_ce": 4.097920034800542,
+          "objective_positions": 31089,
+          "validation": {
+            "tokens": 3102,
+            "ce": 3.3385480417120004,
+            "perplexity": 28.178183441657144
+          }
+        },
+        {
+          "step": 160,
+          "train_token_ce": 3.1356902616369458,
+          "objective_positions": 31659,
+          "validation": {
+            "tokens": 3102,
+            "ce": 2.842677201861954,
+            "perplexity": 17.16164928913819
+          }
+        },
+        {
+          "step": 240,
+          "train_token_ce": 2.653973116224641,
+          "objective_positions": 31498,
+          "validation": {
+            "tokens": 3102,
+            "ce": 2.618992621632717,
+            "perplexity": 13.721893481522484
+          }
+        },
+        {
+          "step": 320,
+          "train_token_ce": 2.3219441265593104,
+          "objective_positions": 31597,
+          "validation": {
+            "tokens": 3102,
+            "ce": 2.467151831227837,
+            "perplexity": 11.788822434450752
+          }
+        }
+      ],
+      "generated_validation": {
+        "rows": 128,
+        "mean_sentence_bleu2": 0.13252095712398146,
+        "exact_match": 0.0,
+        "eos_rate": 0.9765625
+      }
+    }
+  },
+  "attention": {
+    "source": [
+      "he",
+      "is",
+      "at",
+      "home",
+      ".",
+      "<eos>"
+    ],
+    "generated": [
+      "il",
+      "est",
+      "en",
+      "train",
+      "de",
+      "<unk>",
+      ".",
+      "<eos>"
+    ],
+    "weights": [
+      [
+        0.3710309565067291,
+        0.5730538964271545,
+        0.041798580437898636,
+        0.008603591471910477,
+        0.0030584067571908236,
+        0.0024544820189476013
+      ],
+      [
+        0.09211774170398712,
+        0.0503665916621685,
+        0.552476167678833,
+        0.1960476189851761,
+        0.05953367054462433,
+        0.04945827275514603
+      ],
+      [
+        0.004457587841898203,
+        0.0024102330207824707,
+        0.06193985417485237,
+        0.4038596749305725,
+        0.31136101484298706,
+        0.2159717082977295
+      ],
+      [
+        1.8421766071696766e-05,
+        7.642752279934939e-06,
+        0.0009319516248069704,
+        0.24720855057239532,
+        0.5171910524368286,
+        0.2346423715353012
+      ],
+      [
+        3.292969267931767e-05,
+        2.7194542781217024e-05,
+        0.0029702838510274887,
+        0.25469422340393066,
+        0.43646693229675293,
+        0.3058084547519684
+      ],
+      [
+        0.001546039478853345,
+        0.0005331342108547688,
+        0.03693130239844322,
+        0.3664146363735199,
+        0.38174310326576233,
+        0.2128317505121231
+      ],
+      [
+        6.150860281195492e-05,
+        2.9970266041345894e-05,
+        0.007001782767474651,
+        0.3155815005302429,
+        0.3977525532245636,
+        0.27957266569137573
+      ],
+      [
+        0.0009285554988309741,
+        0.0001467475522076711,
+        0.009437416680157185,
+        0.26303666830062866,
+        0.4519606828689575,
+        0.2744899392127991
+      ]
+    ],
+    "shape": [
+      3,
+      10,
+      10
+    ],
+    "masked_weight": 0.0,
+    "split_matches": true
+  }
+}
