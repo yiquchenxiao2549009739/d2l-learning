@@ -77,6 +77,17 @@ __pycache__/
 !output/pdf/10.5-多头注意力-实验手册.pdf
 !output/pdf/10.6-自注意力和位置编码-实验手册.pdf
 !output/pdf/10.7-Transformer-实验手册.pdf
+!output/pdf/11.1-优化和深度学习-实验手册.pdf
+!output/pdf/11.2-凸性-实验手册.pdf
+!output/pdf/11.3-梯度下降-实验手册.pdf
+!output/pdf/11.4-随机梯度下降-实验手册.pdf
+!output/pdf/11.5-小批量随机梯度下降-实验手册.pdf
+!output/pdf/11.6-动量法-实验手册.pdf
+!output/pdf/11.7-AdaGrad 算法-实验手册.pdf
+!output/pdf/11.8-RMSProp 算法-实验手册.pdf
+!output/pdf/11.9-Adadelta-实验手册.pdf
+!output/pdf/11.10-Adam 算法-实验手册.pdf
+!output/pdf/11.11-学习率调度器-实验手册.pdf
 
 # Downloaded data and generated training output
 data/
