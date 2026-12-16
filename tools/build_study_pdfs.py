@@ -142,7 +142,7 @@ class CodeBlock(Flowable):
         canvas.roundRect(0, 0, self.width, self.height, 5, fill=1, stroke=1)
         canvas.setFillColor(MUTED)
         canvas.setFont("CN", 7.6)
-        label = "PYTHON" if self.language == "python" else "结果 / 结构"
+        label = {"python": "PYTHON", "powershell": "PowerShell"}.get(self.language, "结果 / 结构")
         canvas.drawString(12, self.height - 15, label + ("  /  续" if self.continued else ""))
         y = self.height - 31
         for line in self.lines:
@@ -404,6 +404,14 @@ def workbook_story(spec):
         result.extend(markdown_blocks(left, path.parent, 253, WorkbookDoc.main_width))
         result.append(FrameBreak())
         result.extend(markdown_blocks(right, path.parent, 253, WorkbookDoc.side_width))
+    # 三页图解手册留有较多空间，放大讲解和操作命令，旧手册保持原字号。
+    if spec["section"].startswith("12."):
+        body_style = STYLES["Body"].clone("VisualBody", fontSize=11.8, leading=20.5)
+        for i, item in enumerate(result):
+            if isinstance(item, Paragraph) and item.style.name == "Body":
+                result[i] = Paragraph(item.text, body_style)
+            elif isinstance(item, CodeBlock):
+                item.font_size, item.line_height = 9.6, 14.5
     return result
 
 
@@ -962,6 +970,34 @@ SPECS = [
          pages="教材 PDF 511-520 · 正文 493-502",
          source="docs/ch11/11_lr_schedulers.md", start="## 01",
          workbook=True, filename="11.11-学习率调度器-实验手册.pdf"),
+    dict(section="12.1", title="编译器和解释器", date="2026-12-11", chapter="第 12 章",
+         pages="教材 PDF 521-526 · 正文 503-508",
+         source="docs/ch12/01_graph.md", start="## 01",
+         workbook=True, filename="12.1-编译器和解释器-实验手册.pdf"),
+    dict(section="12.2", title="异步计算", date="2026-12-11", chapter="第 12 章",
+         pages="教材 PDF 526-530 · 正文 508-512",
+         source="docs/ch12/02_async.md", start="## 01",
+         workbook=True, filename="12.2-异步计算-实验手册.pdf"),
+    dict(section="12.3", title="自动并行", date="2026-12-11", chapter="第 12 章",
+         pages="教材 PDF 530-534 · 正文 512-516",
+         source="docs/ch12/03_parallel.md", start="## 01",
+         workbook=True, filename="12.3-自动并行-实验手册.pdf"),
+    dict(section="12.4", title="硬件", date="2026-12-11", chapter="第 12 章",
+         pages="教材 PDF 534-546 · 正文 516-528",
+         source="docs/ch12/04_hardware.md", start="## 01",
+         workbook=True, filename="12.4-硬件-实验手册.pdf"),
+    dict(section="12.5", title="多GPU训练", date="2026-12-11", chapter="第 12 章",
+         pages="教材 PDF 546-554 · 正文 528-536",
+         source="docs/ch12/05_split.md", start="## 01",
+         workbook=True, filename="12.5-多GPU训练-实验手册.pdf"),
+    dict(section="12.6", title="多GPU的简洁实现", date="2026-12-11", chapter="第 12 章",
+         pages="教材 PDF 554-557 · 正文 536-539",
+         source="docs/ch12/06_ddp.md", start="## 01",
+         workbook=True, filename="12.6-多GPU的简洁实现-实验手册.pdf"),
+    dict(section="12.7", title="参数服务器", date="2026-12-11", chapter="第 12 章",
+         pages="教材 PDF 558-566 · 正文 540-548",
+         source="docs/ch12/07_server.md", start="## 01",
+         workbook=True, filename="12.7-参数服务器-实验手册.pdf"),
 ]
 
 

@@ -88,6 +88,13 @@ __pycache__/
 !output/pdf/11.9-Adadelta-实验手册.pdf
 !output/pdf/11.10-Adam 算法-实验手册.pdf
 !output/pdf/11.11-学习率调度器-实验手册.pdf
+!output/pdf/12.1-编译器和解释器-实验手册.pdf
+!output/pdf/12.2-异步计算-实验手册.pdf
+!output/pdf/12.3-自动并行-实验手册.pdf
+!output/pdf/12.4-硬件-实验手册.pdf
+!output/pdf/12.5-多GPU训练-实验手册.pdf
+!output/pdf/12.6-多GPU的简洁实现-实验手册.pdf
+!output/pdf/12.7-参数服务器-实验手册.pdf
 
 # Downloaded data and generated training output
 data/

@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第 12 章 · 计算性能</title>
+<style>
+:root{--ink:#16374b;--focus:#00756c;--line:#d5e1e1;--muted:#4d6875}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:#f3f6f5;font:16px/1.65 "Microsoft YaHei","PingFang SC",sans-serif}
+main,.wrap{width:min(1216px,93%);margin:auto}
+header{background:var(--ink);color:white}
+header .wrap,.row,footer,nav{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header .wrap{min-height:57px}
+header span{color:#fac591;margin-right:13px;font-size:14px}
+header strong{font-size:19px;letter-spacing:1px}
+header a{color:#e8f6f3;font-weight:500;font-size:14px}
+a{color:var(--focus);text-decoration:none;font-weight:bold}
+a:hover{text-decoration:underline}
+button,summary{cursor:pointer;font:inherit;font-weight:bold;color:var(--focus)}
+button{background:white;border:1px solid var(--line);border-radius:6px;padding:4px 12px}
+button:hover{border-color:var(--focus)}
+:focus-visible{outline:3px solid #ea9823;outline-offset:3px}
+nav{overflow:auto;white-space:nowrap;border-bottom:1px solid var(--line);gap:15px}
+nav a{font-size:15px;padding:15px 3px 11px;color:var(--muted);border-bottom:3px solid transparent}
+nav [aria-current]{border-color:var(--focus);color:var(--focus)}
+nav small{font:600 13px Consolas,monospace;margin-right:6px}
+h1{font-size:clamp(24px,2.2vw,34px);line-height:1.35;margin:22px 0 8px;letter-spacing:.02em}
+p{margin:0}
+#intro{max-width:68em;margin-bottom:20px}
+.grid{display:grid;grid-template-columns:1.14fr 1fr;align-items:start;gap:24px}
+figure,.demo{border:1px solid var(--line);background:white;margin:0;border-radius:12px;overflow:hidden}
+#image{display:block;width:100%;height:auto;aspect-ratio:7.5/4.65}
+figcaption{background:#e7f0ef;padding:14px 20px;font-size:15px}
+figcaption strong{color:var(--focus);margin-right:10px}
+#switch{float:right;font-size:13px;margin-left:10px}
+h2{font-size:17px;margin:0}
+#source{font-size:14px}
+pre{margin:9px 0 12px;font:15px/1.55 Consolas,monospace;background:#17384b;color:#f2f7f8;padding:14px 18px;border-radius:9px;white-space:pre-wrap;overflow-wrap:anywhere}
+pre b{color:#ffd098;font-weight:500}
+#explain{font-size:15px;margin-bottom:17px}
+.demo{padding:14px 18px}
+label{font-weight:bold}
+output{font:600 17px Consolas,"Microsoft YaHei",sans-serif;color:var(--focus)}
+input{display:block;width:100%;margin:14px 0 18px;accent-color:var(--focus);cursor:pointer}
+#values{display:flex;gap:7px}
+#values div{flex:1;min-width:0;text-align:center;border-radius:6px;padding:6px 0;background:#eef4f4}
+#values div:last-child{color:var(--focus);background:#e0f4ef}
+#values small{display:block;font-size:13px}
+#values b{display:block;font:600 clamp(16px,1.45vw,22px)/1.5 Consolas,monospace}
+#weights{display:flex;gap:2px;margin:0 0 12px;color:white;font-size:13px;text-align:center}
+#weights:empty{display:none}
+#weights span{background:#365e9f;border-radius:3px;line-height:28px}
+#weights .second{background:#b04a20}
+#weights .complete{background:var(--focus)}
+#weights .local{background:#e4eef1;color:var(--ink)}
+#example{color:var(--muted);font-size:13px;margin-bottom:9px}
+#response{margin-top:11px;font-size:15px}
+details{margin-top:17px;font-size:14px}
+summary{display:list-item;width:fit-content}
+details p{margin-top:10px}
+footer{border-top:1px solid var(--line);margin:18px 0 26px;padding-top:16px}
+footer p{color:var(--muted);font-size:15px}
+footer a{flex-shrink:0;background:var(--focus);border-radius:7px;color:white;padding:8px 16px;font-size:15px}
+@media(max-width:920px){
+.grid{grid-template-columns:1fr;gap:18px}
+nav a{padding-top:11px}
+footer{flex-wrap:wrap}
+header span{margin-right:7px;font-size:12px}
+header strong{font-size:16px}
+header a{font-size:13px}
+#intro{font-size:15px}
+pre{font-size:14px;padding:12px}
+.demo{padding:15px}
+}
+@media(max-width:480px){header span{font-size:0}header span:after{content:"12";font-size:16px}nav small{margin-right:4px}.row{gap:6px}#values small{font-size:12px}#source{font-size:12px}output{font-size:14px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div><span>动手学深度学习　/　第 12 章</span><strong>计算性能</strong></div>
+    <a id="pdf" target="_blank" rel="noopener">打开本节 PDF ↗</a>
+  </div>
+</header>
+<main>
+  <nav aria-label="第十二章各节"></nav>
+  <h1 id="question"></h1>
+  <p id="intro"></p>
+  <div class="grid">
+    <figure>
+      <a id="zoom" target="_blank" rel="noopener" title="打开大图"><img id="image" alt=""></a>
+      <figcaption>
+        <button id="switch" type="button" hidden></button>
+        <strong id="tag"></strong><span id="guide"></span>
+      </figcaption>
+    </figure>
+    <section>
+      <div class="row"><h2>读懂这几行</h2><a id="source" target="_blank" rel="noopener"></a></div>
+      <pre id="code"></pre>
+      <p id="explain"></p>
+      <div class="demo">
+        <p id="example" hidden>下方单独演算讲义例子，改参后的结果请看本次运行图。</p>
+        <div class="row"><label for="knob" id="label"></label><output id="setting" for="knob"></output></div>
+        <input type="range" id="knob">
+        <div id="weights" aria-hidden="true"></div>
+        <div id="values" aria-live="polite"></div>
+        <p id="response"></p>
+      </div>
+      <details id="run">
+        <summary>在本机运行，换一个参数</summary>
+        <p>从项目根目录打开 PowerShell。先执行前两行，再用第三行改参。每次运行都会生成新图。</p>
+        <pre id="commands"></pre>
+        <p id="change"></p>
+      </details>
+    </section>
+  </div>
+  <footer><p id="bridge"></p><a id="next"></a></footer>
+  <noscript>请启用 JavaScript 使用滑块，或打开 output/pdf 下的第 12 章手册。</noscript>
+</main>
+<script src="chapter.js"></script>
+</body>
+</html>
