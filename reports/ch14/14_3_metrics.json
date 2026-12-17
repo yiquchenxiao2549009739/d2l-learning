@@ -1,0 +1,65 @@
+{
+  "section": "14.3",
+  "device": "cpu",
+  "option": {
+    "window": 2
+  },
+  "seed": 1403,
+  "torch": "2.4.1+cu121",
+  "vocab": 2868,
+  "eligible": 219415,
+  "centers": 79105,
+  "words": [
+    "assets",
+    "funds",
+    "grew",
+    "during",
+    "latest"
+  ],
+  "positive_counts": [
+    2,
+    3,
+    4,
+    3,
+    2
+  ],
+  "valid_counts": [
+    10,
+    15,
+    20,
+    15,
+    10
+  ],
+  "pairs": 14,
+  "pad": 30,
+  "shape": [
+    5,
+    20
+  ],
+  "positive_words": [
+    [
+      "funds",
+      "grew"
+    ],
+    [
+      "assets",
+      "grew",
+      "during"
+    ],
+    [
+      "assets",
+      "funds",
+      "during",
+      "latest"
+    ],
+    [
+      "funds",
+      "grew",
+      "latest"
+    ],
+    [
+      "grew",
+      "during"
+    ]
+  ]
+}

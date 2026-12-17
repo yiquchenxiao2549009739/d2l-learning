@@ -1,0 +1,144 @@
+{
+  "section": "14.10",
+  "device": "cuda",
+  "option": {
+    "steps": 240
+  },
+  "seed": 1410,
+  "torch": "2.4.1+cu121",
+  "constant_word": "the",
+  "constant_hits": 157,
+  "vocab": 4096,
+  "params": 607234,
+  "train_pairs": 4096,
+  "train_targets": 15803,
+  "trace": [
+    {
+      "step": 0,
+      "mlm": 8.549502508274253,
+      "nsp": 0.695736438035965,
+      "targets": 1928,
+      "mlm_hits": 0,
+      "nsp_hits": 256,
+      "pairs": 512
+    },
+    {
+      "step": 20,
+      "mlm": 7.051775006337779,
+      "nsp": 0.735109731554985,
+      "targets": 1928,
+      "mlm_hits": 157,
+      "nsp_hits": 256,
+      "pairs": 512
+    },
+    {
+      "step": 40,
+      "mlm": 6.448825176078749,
+      "nsp": 0.6955001801252365,
+      "targets": 1928,
+      "mlm_hits": 157,
+      "nsp_hits": 256,
+      "pairs": 512
+    },
+    {
+      "step": 60,
+      "mlm": 6.396658634001783,
+      "nsp": 0.6961702853441238,
+      "targets": 1928,
+      "mlm_hits": 157,
+      "nsp_hits": 256,
+      "pairs": 512
+    },
+    {
+      "step": 80,
+      "mlm": 6.3976043262422335,
+      "nsp": 0.7007565572857857,
+      "targets": 1928,
+      "mlm_hits": 157,
+      "nsp_hits": 256,
+      "pairs": 512
+    },
+    {
+      "step": 100,
+      "mlm": 6.40075147374537,
+      "nsp": 0.6988640129566193,
+      "targets": 1928,
+      "mlm_hits": 164,
+      "nsp_hits": 256,
+      "pairs": 512
+    },
+    {
+      "step": 120,
+      "mlm": 6.407549490819828,
+      "nsp": 0.6931684538722038,
+      "targets": 1928,
+      "mlm_hits": 169,
+      "nsp_hits": 257,
+      "pairs": 512
+    },
+    {
+      "step": 140,
+      "mlm": 6.4203154531257285,
+      "nsp": 0.6930238679051399,
+      "targets": 1928,
+      "mlm_hits": 174,
+      "nsp_hits": 258,
+      "pairs": 512
+    },
+    {
+      "step": 160,
+      "mlm": 6.4186257848601125,
+      "nsp": 0.6928815022110939,
+      "targets": 1928,
+      "mlm_hits": 178,
+      "nsp_hits": 258,
+      "pairs": 512
+    },
+    {
+      "step": 180,
+      "mlm": 6.407842106838938,
+      "nsp": 0.6995443850755692,
+      "targets": 1928,
+      "mlm_hits": 172,
+      "nsp_hits": 256,
+      "pairs": 512
+    },
+    {
+      "step": 200,
+      "mlm": 6.417234882774195,
+      "nsp": 0.7005331069231033,
+      "targets": 1928,
+      "mlm_hits": 195,
+      "nsp_hits": 256,
+      "pairs": 512
+    },
+    {
+      "step": 220,
+      "mlm": 6.413881874925368,
+      "nsp": 0.6923854500055313,
+      "targets": 1928,
+      "mlm_hits": 187,
+      "nsp_hits": 266,
+      "pairs": 512
+    },
+    {
+      "step": 240,
+      "mlm": 6.420159629519055,
+      "nsp": 0.6936789453029633,
+      "targets": 1928,
+      "mlm_hits": 193,
+      "nsp_hits": 256,
+      "pairs": 512
+    }
+  ],
+  "cls_shape": [
+    1,
+    64
+  ],
+  "token_shape": [
+    1,
+    6,
+    64
+  ],
+  "pad_max_error": 4.76837158203125e-07
+}

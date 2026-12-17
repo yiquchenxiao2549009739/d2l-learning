@@ -1,0 +1,38 @@
+{
+  "section": "14.7",
+  "device": "cpu",
+  "option": {
+    "japan": 1
+  },
+  "seed": 1407,
+  "torch": "2.4.1+cu121",
+  "shape": [
+    400000,
+    50
+  ],
+  "country": "japan",
+  "near": [
+    "japanese",
+    "china",
+    "korea",
+    "tokyo"
+  ],
+  "near_scores": [
+    0.8822370767593384,
+    0.8428841829299927,
+    0.8154973983764648,
+    0.8078720569610596
+  ],
+  "analogy": [
+    "tokyo",
+    "shanghai",
+    "japanese",
+    "osaka"
+  ],
+  "analogy_scores": [
+    0.9189773797988892,
+    0.8285551071166992,
+    0.7934627532958984,
+    0.7844295501708984
+  ]
+}

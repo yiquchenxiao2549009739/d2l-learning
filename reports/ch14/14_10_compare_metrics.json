@@ -1,0 +1,45 @@
+{
+  "section": "14.10",
+  "device": "cuda",
+  "option": {
+    "steps": 20
+  },
+  "seed": 1410,
+  "torch": "2.4.1+cu121",
+  "constant_word": "the",
+  "constant_hits": 157,
+  "vocab": 4096,
+  "params": 607234,
+  "train_pairs": 4096,
+  "train_targets": 15803,
+  "trace": [
+    {
+      "step": 0,
+      "mlm": 8.549502508274253,
+      "nsp": 0.695736438035965,
+      "targets": 1928,
+      "mlm_hits": 0,
+      "nsp_hits": 256,
+      "pairs": 512
+    },
+    {
+      "step": 20,
+      "mlm": 7.051775006337779,
+      "nsp": 0.735109731554985,
+      "targets": 1928,
+      "mlm_hits": 157,
+      "nsp_hits": 256,
+      "pairs": 512
+    }
+  ],
+  "cls_shape": [
+    1,
+    64
+  ],
+  "token_shape": [
+    1,
+    6,
+    64
+  ],
+  "pad_max_error": 4.76837158203125e-07
+}

@@ -1,0 +1,65 @@
+{
+  "section": "14.9",
+  "device": "cpu",
+  "option": {
+    "percent": 15
+  },
+  "seed": 1409,
+  "torch": "2.4.1+cu121",
+  "original": [
+    "[CLS]",
+    "i",
+    "did",
+    "not",
+    "know",
+    "then",
+    "[SEP]",
+    "i",
+    "do",
+    "not",
+    "know",
+    "now",
+    "[SEP]"
+  ],
+  "inputs": [
+    "[CLS]",
+    "i",
+    "[MASK]",
+    "not",
+    "know",
+    "then",
+    "[SEP]",
+    "i",
+    "do",
+    "[MASK]",
+    "know",
+    "now",
+    "[SEP]"
+  ],
+  "segments": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "positions": [
+    2,
+    9
+  ],
+  "answers": [
+    "did",
+    "not"
+  ],
+  "masks": 2,
+  "padding": 35,
+  "nsp": 1
+}

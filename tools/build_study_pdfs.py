@@ -409,7 +409,7 @@ def workbook_story(spec):
         result.append(FrameBreak())
         result.extend(markdown_blocks(right, path.parent, 253, WorkbookDoc.side_width))
     # 三页图解手册留有较多空间，放大讲解和操作命令，旧手册保持原字号。
-    if spec["section"].startswith(("12.", "13.")):
+    if spec["section"].startswith(("12.", "13.", "14.")):
         body_style = STYLES["Body"].clone("VisualBody", fontSize=11.8, leading=20.5)
         for i, item in enumerate(result):
             if isinstance(item, Paragraph) and item.style.name == "Body":
@@ -1058,6 +1058,46 @@ SPECS = [
          pages="教材 PDF 659-666 · 正文 641-648",
          source="docs/ch13/14_dogs.md", start="## 01",
          workbook=True, filename="13.14-实战Kaggle比赛：狗的品种识别（ImageNet Dogs）-实验手册.pdf"),
+    dict(section="14.1", title="词嵌入（word2vec）", date="2026-12-17", chapter="第 14 章",
+         pages="教材 PDF 668-672 · 正文 650-654",
+         source="docs/ch14/01_word2vec.md", start="## 01",
+         workbook=True, filename="14.1-词嵌入（word2vec）-实验手册.pdf"),
+    dict(section="14.2", title="近似训练", date="2026-12-17", chapter="第 14 章",
+         pages="教材 PDF 672-675 · 正文 654-657",
+         source="docs/ch14/02_sampling.md", start="## 01",
+         workbook=True, filename="14.2-近似训练-实验手册.pdf"),
+    dict(section="14.3", title="用于预训练词嵌入的数据集", date="2026-12-17", chapter="第 14 章",
+         pages="教材 PDF 675-683 · 正文 657-665",
+         source="docs/ch14/03_ptb.md", start="## 01",
+         workbook=True, filename="14.3-用于预训练词嵌入的数据集-实验手册.pdf"),
+    dict(section="14.4", title="预训练word2vec", date="2026-12-17", chapter="第 14 章",
+         pages="教材 PDF 684-689 · 正文 666-671",
+         source="docs/ch14/04_skipgram.md", start="## 01",
+         workbook=True, filename="14.4-预训练word2vec-实验手册.pdf"),
+    dict(section="14.5", title="全局向量的词嵌入（GloVe）", date="2026-12-17", chapter="第 14 章",
+         pages="教材 PDF 689-692 · 正文 671-674",
+         source="docs/ch14/05_glove.md", start="## 01",
+         workbook=True, filename="14.5-全局向量的词嵌入（GloVe）-实验手册.pdf"),
+    dict(section="14.6", title="子词嵌入", date="2026-12-17", chapter="第 14 章",
+         pages="教材 PDF 692-696 · 正文 674-678",
+         source="docs/ch14/06_subword.md", start="## 01",
+         workbook=True, filename="14.6-子词嵌入-实验手册.pdf"),
+    dict(section="14.7", title="词的相似性和类比任务", date="2026-12-17", chapter="第 14 章",
+         pages="教材 PDF 696-701 · 正文 678-683",
+         source="docs/ch14/07_analogy.md", start="## 01",
+         workbook=True, filename="14.7-词的相似性和类比任务-实验手册.pdf"),
+    dict(section="14.8", title="来自Transformers的双向编码器表示（BERT）", date="2026-12-17", chapter="第 14 章",
+         pages="教材 PDF 701-710 · 正文 683-692",
+         source="docs/ch14/08_bert.md", start="## 01",
+         workbook=True, filename="14.8-来自Transformers的双向编码器表示（BERT）-实验手册.pdf"),
+    dict(section="14.9", title="用于预训练BERT的数据集", date="2026-12-17", chapter="第 14 章",
+         pages="教材 PDF 710-716 · 正文 692-698",
+         source="docs/ch14/09_wiki.md", start="## 01",
+         workbook=True, filename="14.9-用于预训练BERT的数据集-实验手册.pdf"),
+    dict(section="14.10", title="预训练BERT", date="2026-12-17", chapter="第 14 章",
+         pages="教材 PDF 716-720 · 正文 698-702",
+         source="docs/ch14/10_pretrain.md", start="## 01",
+         workbook=True, filename="14.10-预训练BERT-实验手册.pdf"),
 ]
 
 

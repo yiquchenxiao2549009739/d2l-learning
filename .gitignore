@@ -109,6 +109,16 @@ __pycache__/
 !output/pdf/13.12-风格迁移-实验手册.pdf
 !output/pdf/13.13-实战Kaggle比赛：图像分类（CIFAR-10）-实验手册.pdf
 !output/pdf/13.14-实战Kaggle比赛：狗的品种识别（ImageNet Dogs）-实验手册.pdf
+!output/pdf/14.1-词嵌入（word2vec）-实验手册.pdf
+!output/pdf/14.2-近似训练-实验手册.pdf
+!output/pdf/14.3-用于预训练词嵌入的数据集-实验手册.pdf
+!output/pdf/14.4-预训练word2vec-实验手册.pdf
+!output/pdf/14.5-全局向量的词嵌入（GloVe）-实验手册.pdf
+!output/pdf/14.6-子词嵌入-实验手册.pdf
+!output/pdf/14.7-词的相似性和类比任务-实验手册.pdf
+!output/pdf/14.8-来自Transformers的双向编码器表示（BERT）-实验手册.pdf
+!output/pdf/14.9-用于预训练BERT的数据集-实验手册.pdf
+!output/pdf/14.10-预训练BERT-实验手册.pdf
 
 # Downloaded data and generated training output
 data/
