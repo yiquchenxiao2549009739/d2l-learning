@@ -1,0 +1,18 @@
+{
+  "section": "13.1",
+  "device": "cpu",
+  "option": {
+    "crop": 70
+  },
+  "seed": 1301,
+  "torch": "2.4.1+cu121",
+  "size": [
+    500,
+    400
+  ],
+  "crop_hw": [
+    280,
+    350
+  ],
+  "area": 0.49
+}

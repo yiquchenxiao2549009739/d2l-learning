@@ -2,6 +2,41 @@
 
 从“看懂简单代码”开始，逐步做到自己实现、训练和解释模型。
 
+## 第 13 章 · 计算机视觉
+
+**先打开[本地看图页](reports/ch13/index.html)**，选 13.1，把裁剪比例从 70% 切到 45%。两张图同样大，猫身边的背景却越来越少。能否继续用“猫”这个标签？带着这个问题，先学分类，再给猫和狗画框、给行人涂色，最后用两份小型比赛数据练习输出预测。
+
+下载项目后，用浏览器打开 `reports/ch13/index.html` 就可以离线切换 14 节的默认图和改参图，点图可放大。在线阅读可直接点下表的节名或 PDF。每节三页，依次讲原理、读代码和图、动手改一个条件。
+
+| 节次 | 这一节解决的问题 | 动手 |
+| --- | --- | --- |
+| [13.1 图像增广](docs/ch13/01_augment.md) | 图放大回原尺寸，信息也回来了吗？ | [PDF](output/pdf/13.1-图像增广-实验手册.pdf) · [程序](lessons/ch13/01_augment.py) · [练习](exercises/ch13/01_augment.py) |
+| [13.2 微调](docs/ch13/02_finetune.md) | 几百张照片，为什么可以只训练网络的一部分？ | [PDF](output/pdf/13.2-微调-实验手册.pdf) · [程序](lessons/ch13/02_finetune.py) · [练习](exercises/ch13/02_finetune.py) |
+| [13.3 目标检测和边界框](docs/ch13/03_boxes.md) | 把狗翻到右边，边界框该怎么跟过去？ | [PDF](output/pdf/13.3-目标检测和边界框-实验手册.pdf) · [程序](lessons/ch13/03_boxes.py) · [练习](exercises/ch13/03_boxes.py) |
+| [13.4 锚框](docs/ch13/04_anchors.md) | 同一只狗被框了两次，该留哪一个？ | [PDF](output/pdf/13.4-锚框-实验手册.pdf) · [程序](lessons/ch13/04_anchors.py) · [练习](exercises/ch13/04_anchors.py) |
+| [13.5 多尺度目标检测](docs/ch13/05_scales.md) | 为什么小物体更怕候选中心偏一点？ | [PDF](output/pdf/13.5-多尺度目标检测-实验手册.pdf) · [程序](lessons/ch13/05_scales.py) · [练习](exercises/ch13/05_scales.py) |
+| [13.6 目标检测数据集](docs/ch13/06_bananas.md) | 一行 CSV，怎么变成图上准确的香蕉框？ | [PDF](output/pdf/13.6-目标检测数据集-实验手册.pdf) · [程序](lessons/ch13/06_bananas.py) · [练习](exercises/ch13/06_bananas.py) |
+| [13.7 单发多框检测（SSD）](docs/ch13/07_ssd.md) | 怎样一次前向就给出目标分数和位置？ | [PDF](output/pdf/13.7-单发多框检测（SSD）-实验手册.pdf) · [程序](lessons/ch13/07_ssd.py) · [练习](exercises/ch13/07_ssd.py) |
+| [13.8 区域卷积神经网络（R-CNN）系列](docs/ch13/08_rcnn.md) | 先挑出一块区域，能比画矩形多知道什么？ | [PDF](output/pdf/13.8-区域卷积神经网络（R-CNN）系列-实验手册.pdf) · [程序](lessons/ch13/08_rcnn.py) · [练习](exercises/ch13/08_rcnn.py) |
+| [13.9 语义分割和数据集](docs/ch13/09_masks.md) | 有两位行人时，前景应该有几种编号？ | [PDF](output/pdf/13.9-语义分割和数据集-实验手册.pdf) · [程序](lessons/ch13/09_masks.py) · [练习](exercises/ch13/09_masks.py) |
+| [13.10 转置卷积](docs/ch13/10_transpose.md) | 四个数怎样铺成九个数？ | [PDF](output/pdf/13.10-转置卷积-实验手册.pdf) · [程序](lessons/ch13/10_transpose.py) · [练习](exercises/ch13/10_transpose.py) |
+| [13.11 全卷积网络](docs/ch13/11_fcn.md) | 把图像分类器改成逐像素分类器，要动哪里？ | [PDF](output/pdf/13.11-全卷积网络-实验手册.pdf) · [程序](lessons/ch13/11_fcn.py) · [练习](exercises/ch13/11_fcn.py) |
+| [13.12 风格迁移](docs/ch13/12_style.md) | 网络参数完全不变，怎么把山景变成秋色？ | [PDF](output/pdf/13.12-风格迁移-实验手册.pdf) · [程序](lessons/ch13/12_style.py) · [练习](exercises/ch13/12_style.py) |
+| [13.13 实战Kaggle比赛：图像分类（CIFAR-10）](docs/ch13/13_cifar.md) | 一组图片怎样走到一份预测 CSV？ | [PDF](output/pdf/13.13-实战Kaggle比赛：图像分类（CIFAR-10）-实验手册.pdf) · [程序](lessons/ch13/13_cifar.py) · [练习](exercises/ch13/13_cifar.py) |
+| [13.14 实战Kaggle比赛：狗的品种识别（ImageNet Dogs）](docs/ch13/14_dogs.md) | 第一名没变，为什么交叉熵会变？ | [PDF](output/pdf/13.14-实战Kaggle比赛：狗的品种识别（ImageNet%20Dogs）-实验手册.pdf) · [程序](lessons/ch13/14_dogs.py) · [练习](exercises/ch13/14_dogs.py) |
+
+在本机 VS Code 选择 openmmlab，按 F5 运行“13.1 图像增广 · 看图演示”。也可以在项目根目录的 PowerShell 里运行前两行，观察左下角的猫，再执行第三行。
+
+```powershell
+$py = 'D:/Anaconda/envs/openmmlab/python.exe'
+& $py lessons/ch13/01_augment.py --guided
+& $py lessons/ch13/01_augment.py --crop 45
+```
+
+交互终端会尝试打开本次运行图。普通运行只更新 `artifacts/ch13/`，加 `--no-open` 可以只存图。新机器请先看[数据、权重与实测结果](reports/ch13/verification.md)，也可以从无需外部数据的 [13.10 转置卷积](docs/ch13/10_transpose.md) 开始。两份 Kaggle 练习只在本地生成演示 CSV。下一节是 14.1 词嵌入（word2vec）。
+
+## 第 12 章 · 计算性能
+
 第 12 章 **计算性能** 以四条样本串起七节课。先验证计算结果，再测时间、找出等待，最后把任务分给两个进程，检查训练目标有没有变。
 
 **从[看图页](reports/ch12/index.html)开始。** 在本机用浏览器打开 `reports/ch12/index.html`，可以拖动滑块、对照关键代码、逐节切换，无需联网。GitHub 上直接点下表的讲义或 PDF 即可阅读。
@@ -61,18 +96,18 @@ $py = 'D:/Anaconda/envs/openmmlab/python.exe'
 | 5.5 读写文件 | 8 页 | [GitHub 存档 PDF](https://github.com/yiquchenxiao2549009739/d2l-learning/blob/main/output/pdf/5.5-读写文件-学习讲义.pdf) |
 | 5.6 GPU | 7 页 | [GitHub 存档 PDF](https://github.com/yiquchenxiao2549009739/d2l-learning/blob/main/output/pdf/5.6-GPU-学习讲义.pdf) |
 | 6.1 从全连接层到卷积 | 10 页 | [GitHub 存档 PDF](https://github.com/yiquchenxiao2549009739/d2l-learning/blob/main/output/pdf/6.1-从全连接层到卷积-学习讲义.pdf) |
-| 6.2 图像卷积 | 11 页 | [横向实验手册 PDF](output/pdf/6.2-图像卷积-实验手册.pdf) |
-| 6.3 填充和步幅 | 12 页 | [横向实验手册 PDF](output/pdf/6.3-填充和步幅-实验手册.pdf) |
-| 6.4 多输入多输出通道 | 12 页 | [横向实验手册 PDF](output/pdf/6.4-多输入多输出通道-实验手册.pdf) |
-| 6.5 汇聚层 | 12 页 | [横向实验手册 PDF](output/pdf/6.5-汇聚层-实验手册.pdf) |
-| 6.6 卷积神经网络（LeNet） | 20 页 | [横向实验手册 PDF](output/pdf/6.6-卷积神经网络（LeNet）-实验手册.pdf) |
-| 7.1 深度卷积神经网络（AlexNet） | 22 页 | [横向实验手册 PDF](output/pdf/7.1-深度卷积神经网络（AlexNet）-实验手册.pdf) |
-| 7.2 使用块的网络（VGG） | 22 页 | [横向实验手册 PDF](output/pdf/7.2-使用块的网络（VGG）-实验手册.pdf) |
-| 7.3 网络中的网络（NiN） | 22 页 | [横向实验手册 PDF](output/pdf/7.3-网络中的网络（NiN）-实验手册.pdf) |
-| 7.4 含并行连结的网络（GoogLeNet） | 25 页 | [横向实验手册 PDF](output/pdf/7.4-含并行连结的网络（GoogLeNet）-实验手册.pdf) |
-| 7.5 批量规范化 | 30 页 | [横向实验手册 PDF](output/pdf/7.5-批量规范化-实验手册.pdf) |
-| 7.6 残差网络（ResNet） | 27 页 | [横向实验手册 PDF](output/pdf/7.6-残差网络（ResNet）-实验手册.pdf) |
-| 7.7 稠密连接网络（DenseNet） | 24 页 | [横向实验手册 PDF](output/pdf/7.7-稠密连接网络（DenseNet）-实验手册.pdf) |
+| 6.2 图像卷积 | 11 页 | [GitHub 存档 PDF](https://github.com/yiquchenxiao2549009739/d2l-learning/blob/main/output/pdf/6.2-图像卷积-实验手册.pdf) |
+| 6.3 填充和步幅 | 12 页 | [GitHub 存档 PDF](https://github.com/yiquchenxiao2549009739/d2l-learning/blob/main/output/pdf/6.3-填充和步幅-实验手册.pdf) |
+| 6.4 多输入多输出通道 | 12 页 | [GitHub 存档 PDF](https://github.com/yiquchenxiao2549009739/d2l-learning/blob/main/output/pdf/6.4-多输入多输出通道-实验手册.pdf) |
+| 6.5 汇聚层 | 12 页 | [GitHub 存档 PDF](https://github.com/yiquchenxiao2549009739/d2l-learning/blob/main/output/pdf/6.5-汇聚层-实验手册.pdf) |
+| 6.6 卷积神经网络（LeNet） | 20 页 | [GitHub 存档 PDF](https://github.com/yiquchenxiao2549009739/d2l-learning/blob/main/output/pdf/6.6-卷积神经网络（LeNet）-实验手册.pdf) |
+| 7.1 深度卷积神经网络（AlexNet） | 22 页 | [GitHub 存档 PDF](https://github.com/yiquchenxiao2549009739/d2l-learning/blob/main/output/pdf/7.1-深度卷积神经网络（AlexNet）-实验手册.pdf) |
+| 7.2 使用块的网络（VGG） | 22 页 | [GitHub 存档 PDF](https://github.com/yiquchenxiao2549009739/d2l-learning/blob/main/output/pdf/7.2-使用块的网络（VGG）-实验手册.pdf) |
+| 7.3 网络中的网络（NiN） | 22 页 | [GitHub 存档 PDF](https://github.com/yiquchenxiao2549009739/d2l-learning/blob/main/output/pdf/7.3-网络中的网络（NiN）-实验手册.pdf) |
+| 7.4 含并行连结的网络（GoogLeNet） | 25 页 | [GitHub 存档 PDF](https://github.com/yiquchenxiao2549009739/d2l-learning/blob/main/output/pdf/7.4-含并行连结的网络（GoogLeNet）-实验手册.pdf) |
+| 7.5 批量规范化 | 30 页 | [GitHub 存档 PDF](https://github.com/yiquchenxiao2549009739/d2l-learning/blob/main/output/pdf/7.5-批量规范化-实验手册.pdf) |
+| 7.6 残差网络（ResNet） | 27 页 | [GitHub 存档 PDF](https://github.com/yiquchenxiao2549009739/d2l-learning/blob/main/output/pdf/7.6-残差网络（ResNet）-实验手册.pdf) |
+| 7.7 稠密连接网络（DenseNet） | 24 页 | [GitHub 存档 PDF](https://github.com/yiquchenxiao2549009739/d2l-learning/blob/main/output/pdf/7.7-稠密连接网络（DenseNet）-实验手册.pdf) |
 | 8.1 序列模型 | 23 页 | [横向实验手册 PDF](output/pdf/8.1-序列模型-实验手册.pdf) |
 | 8.2 文本预处理 | 19 页 | [横向实验手册 PDF](output/pdf/8.2-文本预处理-实验手册.pdf) |
 | 8.3 语言模型和数据集 | 22 页 | [横向实验手册 PDF](output/pdf/8.3-语言模型和数据集-实验手册.pdf) |
@@ -113,8 +148,22 @@ $py = 'D:/Anaconda/envs/openmmlab/python.exe'
 | 12.5 多GPU训练 | 3 页 | [图解实验手册 PDF](output/pdf/12.5-多GPU训练-实验手册.pdf) |
 | 12.6 多GPU的简洁实现 | 3 页 | [图解实验手册 PDF](output/pdf/12.6-多GPU的简洁实现-实验手册.pdf) |
 | 12.7 参数服务器 | 3 页 | [图解实验手册 PDF](output/pdf/12.7-参数服务器-实验手册.pdf) |
+| 13.1 图像增广 | 3 页 | [图解实验手册 PDF](output/pdf/13.1-图像增广-实验手册.pdf) |
+| 13.2 微调 | 3 页 | [图解实验手册 PDF](output/pdf/13.2-微调-实验手册.pdf) |
+| 13.3 目标检测和边界框 | 3 页 | [图解实验手册 PDF](output/pdf/13.3-目标检测和边界框-实验手册.pdf) |
+| 13.4 锚框 | 3 页 | [图解实验手册 PDF](output/pdf/13.4-锚框-实验手册.pdf) |
+| 13.5 多尺度目标检测 | 3 页 | [图解实验手册 PDF](output/pdf/13.5-多尺度目标检测-实验手册.pdf) |
+| 13.6 目标检测数据集 | 3 页 | [图解实验手册 PDF](output/pdf/13.6-目标检测数据集-实验手册.pdf) |
+| 13.7 单发多框检测（SSD） | 3 页 | [图解实验手册 PDF](output/pdf/13.7-单发多框检测（SSD）-实验手册.pdf) |
+| 13.8 区域卷积神经网络（R-CNN）系列 | 3 页 | [图解实验手册 PDF](output/pdf/13.8-区域卷积神经网络（R-CNN）系列-实验手册.pdf) |
+| 13.9 语义分割和数据集 | 3 页 | [图解实验手册 PDF](output/pdf/13.9-语义分割和数据集-实验手册.pdf) |
+| 13.10 转置卷积 | 3 页 | [图解实验手册 PDF](output/pdf/13.10-转置卷积-实验手册.pdf) |
+| 13.11 全卷积网络 | 3 页 | [图解实验手册 PDF](output/pdf/13.11-全卷积网络-实验手册.pdf) |
+| 13.12 风格迁移 | 3 页 | [图解实验手册 PDF](output/pdf/13.12-风格迁移-实验手册.pdf) |
+| 13.13 实战Kaggle比赛：图像分类（CIFAR-10） | 3 页 | [图解实验手册 PDF](output/pdf/13.13-实战Kaggle比赛：图像分类（CIFAR-10）-实验手册.pdf) |
+| 13.14 实战Kaggle比赛：狗的品种识别（ImageNet Dogs） | 3 页 | [图解实验手册 PDF](output/pdf/13.14-实战Kaggle比赛：狗的品种识别（ImageNet%20Dogs）-实验手册.pdf) |
 
-八十三份包含原理、代码示例、结果解释与综合练习，嵌入中文字体并提供章节书签和页码。2.2 附有预处理数据；2.3–2.5 配有原理图及模型计算；2.6 配有频率收敛、贝叶斯更新、条件独立和均值方差四张图，贯通抽样与条件判断。2.7 通过查阅工具、签名解释和最小实验贯通整节。3.1 配有训练、正态分布、损失与网络四张图，并对照最小二乘和梯度下降。3.2 配有尾批、训练与学习率三张图，逐步组织生成器和手写 SGD。3.3 配有训练、实现对照与离群值三张图，贯通 DataLoader、Linear、MSELoss、SGD；同批对照核对损失尺度，并说明教材 Huber 公式与 SmoothL1Loss 的关系。3.4 配有得分与概率、交叉熵与温度、训练、分类区域与测试计数四张图，覆盖标签、梯度、信息论及全部节末拓展。3.5 配有十类样本、像素与 Resize、批次形状及性能对照四张图，使用本机已有 Fashion-MNIST 完成真实读取。3.6 配有训练、正确/错误预测、混淆矩阵与权重四张图，手写稳定交叉熵、SGD、累加统计和完整真实图像训练。3.7 配有组件、正式训练、调参与延长轮数四图，对应 Flatten、Linear、CrossEntropyLoss、SGD；附同起点逐步等价核对及教材两道练习。4.1 配有网络、激活及梯度、训练、分类区域、分段仿射五图，含三模型XOR对照和全部教材练习，区分通用近似、优化和泛化。4.2配有前向、真实训练、预测及子集搜索四图，手写Parameter模型与max-ReLU，核对原点约定并完成九组/18检查点有限搜索。4.3配有模块、正式训练、三类实验与初始化尺度四图；激活对照共用完全相同初值，九方案限定子集比较深度/学习率、激活和初始化。4.4配有数据职责与五折、SGD、拟合曲线、次数/数据量、缩放五图；区分容量、优化与数值问题，覆盖全部四道教材练习。4.5配有惩罚几何、正式训练、λ扫描和偏置分组四图；对齐半MSE/完整MSE、核对四种SGD写法，补充L1、Frobenius、MAP先验与全部六题。4.6配有掩码、条件矩、正式训练、子集比较与激活方差五图；覆盖模式切换、十一方案、两种替代噪声及全部七题。4.7配有无偏置/隐藏偏置计算图、梯度分支、三路径训练、保存内存与Hessian六图；手写反传、autograd和框架SGD同起点对齐，覆盖全部五题。4.8配有标量链、矩阵连乘、逐层尺度、初始化API、对称/LARS、真实训练六图；区分方差与二阶矩、Xavier折中与稳定保证，完整覆盖四题。4.9配有协变量模型、域密度比、风险/ESS、标签比例、概念/在线、反馈/分组六图；涵盖三类偏移、带域先验修正的加权训练、标签矩阵归一化及全部四题。4.10配有流程、价格、预处理、五折比较、训练、预测和非随机缺失七图；真实数据折内预处理、八候选/40折训练、完整预测导出与六题一并准备。5.1配有块结构、注册、动态计算、独立/共享实例与训练五图；覆盖自定义、顺序、平行、嵌套、buffer和三道教材练习。5.2配有参数路径、初始化分布、共享梯度、训练及参数/梯度范数五图；覆盖快照、嵌套参数、内置/自定义初始化、绑定训练与全部四题。5.3配有形状确定流程、三种构造时机和同起点训练三图，覆盖Linear/LazyLinear、部分物化、试运行、尺寸变化、随机顺序与三题。5.4配有中心化、二次层训练和单边频谱三图，覆盖参数注册、梯度路径与两道教材练习。5.5配有续训对照图，覆盖张量保存、恢复预测、检查点和部分复用。5.6配有本机计时对照图，覆盖设备、模型训练、跨设备恢复、同步计时和四道教材练习。6.1 配有 L 形扫描响应和跨位置预测误差两图，覆盖卷积核推导、通道和六道教材练习。6.2 采用横向双栏实验手册，配有滑窗、边缘、训练和感受野四图。
+九十七份包含原理、代码示例、结果解释与综合练习，嵌入中文字体并提供章节书签和页码。2.2 附有预处理数据；2.3–2.5 配有原理图及模型计算；2.6 配有频率收敛、贝叶斯更新、条件独立和均值方差四张图，贯通抽样与条件判断。2.7 通过查阅工具、签名解释和最小实验贯通整节。3.1 配有训练、正态分布、损失与网络四张图，并对照最小二乘和梯度下降。3.2 配有尾批、训练与学习率三张图，逐步组织生成器和手写 SGD。3.3 配有训练、实现对照与离群值三张图，贯通 DataLoader、Linear、MSELoss、SGD；同批对照核对损失尺度，并说明教材 Huber 公式与 SmoothL1Loss 的关系。3.4 配有得分与概率、交叉熵与温度、训练、分类区域与测试计数四张图，覆盖标签、梯度、信息论及全部节末拓展。3.5 配有十类样本、像素与 Resize、批次形状及性能对照四张图，使用本机已有 Fashion-MNIST 完成真实读取。3.6 配有训练、正确/错误预测、混淆矩阵与权重四张图，手写稳定交叉熵、SGD、累加统计和完整真实图像训练。3.7 配有组件、正式训练、调参与延长轮数四图，对应 Flatten、Linear、CrossEntropyLoss、SGD；附同起点逐步等价核对及教材两道练习。4.1 配有网络、激活及梯度、训练、分类区域、分段仿射五图，含三模型XOR对照和全部教材练习，区分通用近似、优化和泛化。4.2配有前向、真实训练、预测及子集搜索四图，手写Parameter模型与max-ReLU，核对原点约定并完成九组/18检查点有限搜索。4.3配有模块、正式训练、三类实验与初始化尺度四图；激活对照共用完全相同初值，九方案限定子集比较深度/学习率、激活和初始化。4.4配有数据职责与五折、SGD、拟合曲线、次数/数据量、缩放五图；区分容量、优化与数值问题，覆盖全部四道教材练习。4.5配有惩罚几何、正式训练、λ扫描和偏置分组四图；对齐半MSE/完整MSE、核对四种SGD写法，补充L1、Frobenius、MAP先验与全部六题。4.6配有掩码、条件矩、正式训练、子集比较与激活方差五图；覆盖模式切换、十一方案、两种替代噪声及全部七题。4.7配有无偏置/隐藏偏置计算图、梯度分支、三路径训练、保存内存与Hessian六图；手写反传、autograd和框架SGD同起点对齐，覆盖全部五题。4.8配有标量链、矩阵连乘、逐层尺度、初始化API、对称/LARS、真实训练六图；区分方差与二阶矩、Xavier折中与稳定保证，完整覆盖四题。4.9配有协变量模型、域密度比、风险/ESS、标签比例、概念/在线、反馈/分组六图；涵盖三类偏移、带域先验修正的加权训练、标签矩阵归一化及全部四题。4.10配有流程、价格、预处理、五折比较、训练、预测和非随机缺失七图；真实数据折内预处理、八候选/40折训练、完整预测导出与六题一并准备。5.1配有块结构、注册、动态计算、独立/共享实例与训练五图；覆盖自定义、顺序、平行、嵌套、buffer和三道教材练习。5.2配有参数路径、初始化分布、共享梯度、训练及参数/梯度范数五图；覆盖快照、嵌套参数、内置/自定义初始化、绑定训练与全部四题。5.3配有形状确定流程、三种构造时机和同起点训练三图，覆盖Linear/LazyLinear、部分物化、试运行、尺寸变化、随机顺序与三题。5.4配有中心化、二次层训练和单边频谱三图，覆盖参数注册、梯度路径与两道教材练习。5.5配有续训对照图，覆盖张量保存、恢复预测、检查点和部分复用。5.6配有本机计时对照图，覆盖设备、模型训练、跨设备恢复、同步计时和四道教材练习。6.1 配有 L 形扫描响应和跨位置预测误差两图，覆盖卷积核推导、通道和六道教材练习。6.2 采用横向双栏实验手册，配有滑窗、边缘、训练和感受野四图。
 
 6.1、6.2、6.3 已按连贯教学要求覆盖重写，分别为 10、11、12 页。每节先讲原理与前后联系，再给出完整跟做代码、运行命令、预期输出、结果解释、单项参数对照和分阶段综合练习。原理配图共十张，三个演示与三个练习入口一并更新。
 
@@ -122,7 +171,7 @@ $py = 'D:/Anaconda/envs/openmmlab/python.exe'
 
 6.6 新增 20 页横向手册与五张图。正式 LeNet 有 61706 参数，Fashion-MNIST 十轮测试 82.55%；九候选只用 2000/1000 子集比较验证 CE，MNIST 预定双方案各五轮。含两层真实激活、八处留空练习及完整跟做代码。
 
-PDF 由 `tools/build_study_pdfs.py` 使用现有文档工具环境生成，不需要修改 openmmlab。用 `--section` 加节号分别重建，例如 `--section 12.1`。原始教材仍不纳入 Git；只允许上述学习 PDF 同步。
+PDF 由 `tools/build_study_pdfs.py` 使用现有文档工具环境生成，不需要修改 openmmlab。用 `--section` 加节号分别重建，例如 `--section 13.1`。原始教材仍不纳入 Git；只允许上述学习 PDF 同步。
 
 2.1–2.7 PDF原位置的本地删除均保留、不提交，GitHub存档仍在。2.6/2.7在4.5制作期间移入既有output/pdf/D归档，字节与移动前一致；旧删除的检测历史见AGENTS.md。已有4.3代码修改、2.7帮助记录修改和未跟踪02_whole_process.py均保留，不纳入本节提交。
 

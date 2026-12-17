@@ -376,8 +376,12 @@ class WorkbookDoc(StudyDoc):
         canvas.setFont("CN-Bold", 10)
         canvas.drawString(m, h - 30, f"动手学深度学习   /   {self.spec['chapter']}实验手册")
         canvas.setFillColor(colors.white)
-        canvas.setFont("CN-Bold", 24)
-        canvas.drawString(m, h - 65, self.spec["section"] + "  " + self.spec["title"])
+        heading = self.spec["section"] + "  " + self.spec["title"]
+        # 长标题给右侧教材页码留出一段间距。
+        limit = w - 2 * m - pdfmetrics.stringWidth(self.spec["pages"], "CN", 10) - 22
+        size = min(24, limit / pdfmetrics.stringWidth(heading, "CN-Bold", 1))
+        canvas.setFont("CN-Bold", size)
+        canvas.drawString(m, h - 65, heading)
         canvas.setFont("CN", 10)
         canvas.drawRightString(w - m, h - 63, self.spec["pages"])
         canvas.setFillColor(colors.HexColor("#F4F7F7"))
@@ -405,7 +409,7 @@ def workbook_story(spec):
         result.append(FrameBreak())
         result.extend(markdown_blocks(right, path.parent, 253, WorkbookDoc.side_width))
     # 三页图解手册留有较多空间，放大讲解和操作命令，旧手册保持原字号。
-    if spec["section"].startswith("12."):
+    if spec["section"].startswith(("12.", "13.")):
         body_style = STYLES["Body"].clone("VisualBody", fontSize=11.8, leading=20.5)
         for i, item in enumerate(result):
             if isinstance(item, Paragraph) and item.style.name == "Body":
@@ -998,6 +1002,62 @@ SPECS = [
          pages="教材 PDF 558-566 · 正文 540-548",
          source="docs/ch12/07_server.md", start="## 01",
          workbook=True, filename="12.7-参数服务器-实验手册.pdf"),
+    dict(section="13.1", title="图像增广", date="2026-12-17", chapter="第 13 章",
+         pages="教材 PDF 567-575 · 正文 549-557",
+         source="docs/ch13/01_augment.md", start="## 01",
+         workbook=True, filename="13.1-图像增广-实验手册.pdf"),
+    dict(section="13.2", title="微调", date="2026-12-17", chapter="第 13 章",
+         pages="教材 PDF 575-582 · 正文 557-564",
+         source="docs/ch13/02_finetune.md", start="## 01",
+         workbook=True, filename="13.2-微调-实验手册.pdf"),
+    dict(section="13.3", title="目标检测和边界框", date="2026-12-17", chapter="第 13 章",
+         pages="教材 PDF 582-585 · 正文 564-567",
+         source="docs/ch13/03_boxes.md", start="## 01",
+         workbook=True, filename="13.3-目标检测和边界框-实验手册.pdf"),
+    dict(section="13.4", title="锚框", date="2026-12-17", chapter="第 13 章",
+         pages="教材 PDF 585-599 · 正文 567-581",
+         source="docs/ch13/04_anchors.md", start="## 01",
+         workbook=True, filename="13.4-锚框-实验手册.pdf"),
+    dict(section="13.5", title="多尺度目标检测", date="2026-12-17", chapter="第 13 章",
+         pages="教材 PDF 599-602 · 正文 581-584",
+         source="docs/ch13/05_scales.md", start="## 01",
+         workbook=True, filename="13.5-多尺度目标检测-实验手册.pdf"),
+    dict(section="13.6", title="目标检测数据集", date="2026-12-17", chapter="第 13 章",
+         pages="教材 PDF 602-605 · 正文 584-587",
+         source="docs/ch13/06_bananas.md", start="## 01",
+         workbook=True, filename="13.6-目标检测数据集-实验手册.pdf"),
+    dict(section="13.7", title="单发多框检测（SSD）", date="2026-12-17", chapter="第 13 章",
+         pages="教材 PDF 606-617 · 正文 588-599",
+         source="docs/ch13/07_ssd.md", start="## 01",
+         workbook=True, filename="13.7-单发多框检测（SSD）-实验手册.pdf"),
+    dict(section="13.8", title="区域卷积神经网络（R-CNN）系列", date="2026-12-17", chapter="第 13 章",
+         pages="教材 PDF 617-623 · 正文 599-605",
+         source="docs/ch13/08_rcnn.md", start="## 01",
+         workbook=True, filename="13.8-区域卷积神经网络（R-CNN）系列-实验手册.pdf"),
+    dict(section="13.9", title="语义分割和数据集", date="2026-12-17", chapter="第 13 章",
+         pages="教材 PDF 623-630 · 正文 605-612",
+         source="docs/ch13/09_masks.md", start="## 01",
+         workbook=True, filename="13.9-语义分割和数据集-实验手册.pdf"),
+    dict(section="13.10", title="转置卷积", date="2026-12-17", chapter="第 13 章",
+         pages="教材 PDF 630-635 · 正文 612-617",
+         source="docs/ch13/10_transpose.md", start="## 01",
+         workbook=True, filename="13.10-转置卷积-实验手册.pdf"),
+    dict(section="13.11", title="全卷积网络", date="2026-12-17", chapter="第 13 章",
+         pages="教材 PDF 635-642 · 正文 617-624",
+         source="docs/ch13/11_fcn.md", start="## 01",
+         workbook=True, filename="13.11-全卷积网络-实验手册.pdf"),
+    dict(section="13.12", title="风格迁移", date="2026-12-17", chapter="第 13 章",
+         pages="教材 PDF 642-650 · 正文 624-632",
+         source="docs/ch13/12_style.md", start="## 01",
+         workbook=True, filename="13.12-风格迁移-实验手册.pdf"),
+    dict(section="13.13", title="实战Kaggle比赛：图像分类（CIFAR-10）", date="2026-12-17", chapter="第 13 章",
+         pages="教材 PDF 650-659 · 正文 632-641",
+         source="docs/ch13/13_cifar.md", start="## 01",
+         workbook=True, filename="13.13-实战Kaggle比赛：图像分类（CIFAR-10）-实验手册.pdf"),
+    dict(section="13.14", title="实战Kaggle比赛：狗的品种识别（ImageNet Dogs）", date="2026-12-17", chapter="第 13 章",
+         pages="教材 PDF 659-666 · 正文 641-648",
+         source="docs/ch13/14_dogs.md", start="## 01",
+         workbook=True, filename="13.14-实战Kaggle比赛：狗的品种识别（ImageNet Dogs）-实验手册.pdf"),
 ]
 
 

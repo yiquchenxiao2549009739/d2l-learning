@@ -1,0 +1,19 @@
+{
+  "section": "13.9",
+  "device": "cpu",
+  "option": {
+    "index": 1
+  },
+  "seed": 1309,
+  "torch": "2.4.1+cu121",
+  "name": "FudanPed00002",
+  "labels": [
+    1
+  ],
+  "foreground_pixels": 3909,
+  "size": [
+    240,
+    224
+  ],
+  "fraction": 0.07271205357142857
+}

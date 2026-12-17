@@ -1,0 +1,26 @@
+{
+  "section": "13.14",
+  "device": "cuda",
+  "option": {
+    "temperature": 2
+  },
+  "seed": 1314,
+  "torch": "2.4.1+cu121",
+  "train": 880,
+  "valid": 120,
+  "accuracy": 0.6500000357627869,
+  "log_loss": 1.4647102355957031,
+  "first_top4": [
+    "norwich_terrier",
+    "australian_terrier",
+    "norfolk_terrier",
+    "irish_terrier"
+  ],
+  "first_prob": [
+    0.3195370137691498,
+    0.2068827599287033,
+    0.09037216752767563,
+    0.051374610513448715
+  ],
+  "max_sum_error": 1.1920928955078125e-07
+}

@@ -1,0 +1,24 @@
+{
+  "section": "13.11",
+  "device": "cuda",
+  "option": {
+    "epochs": 1
+  },
+  "seed": 1311,
+  "torch": "2.4.1+cu121",
+  "train": 138,
+  "valid": 32,
+  "first_index": 45,
+  "feature": [
+    170,
+    96,
+    10,
+    12
+  ],
+  "foreground_iou": [
+    0.44279480431275997
+  ],
+  "intersection": 130392,
+  "union": 294475,
+  "accuracy": 0.8330861926078796
+}
