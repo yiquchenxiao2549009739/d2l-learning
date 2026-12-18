@@ -1,0 +1,70 @@
+{
+  "section": "16.6",
+  "device": "cpu",
+  "option": {
+    "mean": 1
+  },
+  "seed": 1606,
+  "torch": "2.4.1+cu121",
+  "version": "0.17.6",
+  "signatures": {
+    "load_array": "(data_arrays, batch_size, is_train=True)",
+    "linreg": "(X, w, b)",
+    "squared_loss": "(y_hat, y)",
+    "sgd": "(params, lr, batch_size)",
+    "try_gpu": "(i=0)",
+    "Timer": "()",
+    "BERTModel": "(vocab_size, num_hiddens, norm_shape, ffn_num_input, ffn_num_hiddens, num_heads, num_layers, dropout, max_len=1000, key_size=768, query_size=768, value_size=768, hid_in_features=768, mlm_in_features=768, nsp_in_features=768)"
+  },
+  "steps": [
+    {
+      "batch": 3,
+      "gradient": -18.666666666666664,
+      "w": 0.24888888888888885,
+      "ref": 0.7466666666666666
+    },
+    {
+      "batch": 2,
+      "gradient": -76.89777777777778,
+      "w": 1.7868444444444445,
+      "ref": 3.4143999999999997
+    },
+    {
+      "batch": 3,
+      "gradient": -10.328059259259259,
+      "w": 1.924551901234568,
+      "ref": 3.5237119999999997
+    },
+    {
+      "batch": 2,
+      "gradient": -42.546686024691354,
+      "w": 2.775485621728395,
+      "ref": 3.9142681599999998
+    },
+    {
+      "batch": 3,
+      "gradient": -5.714400431934155,
+      "w": 2.851677627487517,
+      "ref": 3.9302714367999996
+    },
+    {
+      "batch": 2,
+      "gradient": -23.5406086365059,
+      "w": 3.3224898002176353,
+      "ref": 3.987448858624
+    },
+    {
+      "batch": 3,
+      "gradient": -3.1617142656510353,
+      "w": 3.364645990426316,
+      "ref": 3.98979173834752
+    },
+    {
+      "batch": 2,
+      "gradient": -13.024757196260522,
+      "w": 3.6251411343515265,
+      "ref": 3.9981625129025535
+    }
+  ],
+  "max_error": 1.6275555555555552
+}

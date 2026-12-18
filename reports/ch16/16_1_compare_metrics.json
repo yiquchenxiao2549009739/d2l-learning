@@ -1,0 +1,28 @@
+{
+  "section": "16.1",
+  "device": "cpu",
+  "option": {
+    "refresh": 0
+  },
+  "seed": 1601,
+  "torch": "2.4.1+cu121",
+  "before": [
+    4.0,
+    6.0
+  ],
+  "after": [
+    4.0,
+    6.0
+  ],
+  "execution": {
+    "setup": 1,
+    "derive": 2,
+    "change": 3,
+    "read": 4,
+    "benchmark": 5
+  },
+  "cpu_median_ms": {
+    "AB": 6.0289,
+    "ATB": 5.4652
+  }
+}

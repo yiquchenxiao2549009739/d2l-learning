@@ -409,7 +409,7 @@ def workbook_story(spec):
         result.append(FrameBreak())
         result.extend(markdown_blocks(right, path.parent, 253, WorkbookDoc.side_width))
     # 三页图解手册留有较多空间，放大讲解和操作命令，旧手册保持原字号。
-    if spec["section"].startswith(("12.", "13.", "14.", "15.")):
+    if spec["section"].startswith(("12.", "13.", "14.", "15.", "16.")):
         body_style = STYLES["Body"].clone("VisualBody", fontSize=11.8, leading=20.5)
         for i, item in enumerate(result):
             if isinstance(item, Paragraph) and item.style.name == "Body":
@@ -1126,6 +1126,30 @@ SPECS = [
          pages="教材 PDF 752-758 · 正文 734-740",
          source="docs/ch15/07_finetune.md", start="## 01",
          workbook=True, filename="15.7-自然语言推断：微调BERT-实验手册.pdf"),
+    dict(section="16.1", title="使用Jupyter Notebook", date="2026-12-18", chapter="第 16 章",
+         pages="教材 PDF 759-765 · 正文 741-747",
+         source="docs/ch16/01_notebook.md", start="## 01",
+         workbook=True, filename="16.1-使用Jupyter Notebook-实验手册.pdf"),
+    dict(section="16.2", title="使用Amazon SageMaker", date="2026-12-18", chapter="第 16 章",
+         pages="教材 PDF 765-768 · 正文 747-750",
+         source="docs/ch16/02_sagemaker.md", start="## 01",
+         workbook=True, filename="16.2-使用Amazon SageMaker-实验手册.pdf"),
+    dict(section="16.3", title="使用Amazon EC2实例", date="2026-12-18", chapter="第 16 章",
+         pages="教材 PDF 768-776 · 正文 750-758",
+         source="docs/ch16/03_ec2.md", start="## 01",
+         workbook=True, filename="16.3-使用Amazon EC2实例-实验手册.pdf"),
+    dict(section="16.4", title="选择服务器和GPU", date="2026-12-18", chapter="第 16 章",
+         pages="教材 PDF 776-780 · 正文 758-762",
+         source="docs/ch16/04_hardware.md", start="## 01",
+         workbook=True, filename="16.4-选择服务器和GPU-实验手册.pdf"),
+    dict(section="16.5", title="为本书做贡献", date="2026-12-18", chapter="第 16 章",
+         pages="教材 PDF 781-785 · 正文 763-767",
+         source="docs/ch16/05_contribute.md", start="## 01",
+         workbook=True, filename="16.5-为本书做贡献-实验手册.pdf"),
+    dict(section="16.6", title="d2l API 文档", date="2026-12-18", chapter="第 16 章",
+         pages="教材 PDF 785-786 · 正文 767-768",
+         source="docs/ch16/06_api.md", start="## 01",
+         workbook=True, filename="16.6-d2l API 文档-实验手册.pdf"),
 ]
 
 

@@ -126,6 +126,12 @@ __pycache__/
 !output/pdf/15.5-自然语言推断：使用注意力-实验手册.pdf
 !output/pdf/15.6-针对序列级和词元级应用微调BERT-实验手册.pdf
 !output/pdf/15.7-自然语言推断：微调BERT-实验手册.pdf
+!output/pdf/16.1-使用Jupyter Notebook-实验手册.pdf
+!output/pdf/16.2-使用Amazon SageMaker-实验手册.pdf
+!output/pdf/16.3-使用Amazon EC2实例-实验手册.pdf
+!output/pdf/16.4-选择服务器和GPU-实验手册.pdf
+!output/pdf/16.5-为本书做贡献-实验手册.pdf
+!output/pdf/16.6-d2l API 文档-实验手册.pdf
 
 # Downloaded data and generated training output
 data/

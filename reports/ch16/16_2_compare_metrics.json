@@ -1,0 +1,197 @@
+{
+  "section": "16.2",
+  "device": "cpu",
+  "option": {
+    "idle": 0
+  },
+  "seed": 1602,
+  "torch": "2.4.1+cu121",
+  "scenarios": [
+    {
+      "idle": 0,
+      "minutes": 30,
+      "compute": 1.8,
+      "storage": 0.24,
+      "total": 2.04
+    },
+    {
+      "idle": 5,
+      "minutes": 35,
+      "compute": 2.1,
+      "storage": 0.24,
+      "total": 2.34
+    },
+    {
+      "idle": 10,
+      "minutes": 40,
+      "compute": 2.4,
+      "storage": 0.24,
+      "total": 2.64
+    },
+    {
+      "idle": 15,
+      "minutes": 45,
+      "compute": 2.7,
+      "storage": 0.24,
+      "total": 2.94
+    },
+    {
+      "idle": 20,
+      "minutes": 50,
+      "compute": 3.0,
+      "storage": 0.24,
+      "total": 3.24
+    },
+    {
+      "idle": 25,
+      "minutes": 55,
+      "compute": 3.3,
+      "storage": 0.24,
+      "total": 3.54
+    },
+    {
+      "idle": 30,
+      "minutes": 60,
+      "compute": 3.6,
+      "storage": 0.24,
+      "total": 3.84
+    },
+    {
+      "idle": 35,
+      "minutes": 65,
+      "compute": 3.9,
+      "storage": 0.24,
+      "total": 4.14
+    },
+    {
+      "idle": 40,
+      "minutes": 70,
+      "compute": 4.2,
+      "storage": 0.24,
+      "total": 4.44
+    },
+    {
+      "idle": 45,
+      "minutes": 75,
+      "compute": 4.5,
+      "storage": 0.24,
+      "total": 4.74
+    },
+    {
+      "idle": 50,
+      "minutes": 80,
+      "compute": 4.8,
+      "storage": 0.24,
+      "total": 5.04
+    },
+    {
+      "idle": 55,
+      "minutes": 85,
+      "compute": 5.1,
+      "storage": 0.24,
+      "total": 5.34
+    },
+    {
+      "idle": 60,
+      "minutes": 90,
+      "compute": 5.4,
+      "storage": 0.24,
+      "total": 5.64
+    },
+    {
+      "idle": 65,
+      "minutes": 95,
+      "compute": 5.7,
+      "storage": 0.24,
+      "total": 5.94
+    },
+    {
+      "idle": 70,
+      "minutes": 100,
+      "compute": 6.0,
+      "storage": 0.24,
+      "total": 6.24
+    },
+    {
+      "idle": 75,
+      "minutes": 105,
+      "compute": 6.3,
+      "storage": 0.24,
+      "total": 6.54
+    },
+    {
+      "idle": 80,
+      "minutes": 110,
+      "compute": 6.6,
+      "storage": 0.24,
+      "total": 6.84
+    },
+    {
+      "idle": 85,
+      "minutes": 115,
+      "compute": 6.9,
+      "storage": 0.24,
+      "total": 7.14
+    },
+    {
+      "idle": 90,
+      "minutes": 120,
+      "compute": 7.2,
+      "storage": 0.24,
+      "total": 7.44
+    },
+    {
+      "idle": 95,
+      "minutes": 125,
+      "compute": 7.5,
+      "storage": 0.24,
+      "total": 7.74
+    },
+    {
+      "idle": 100,
+      "minutes": 130,
+      "compute": 7.8,
+      "storage": 0.24,
+      "total": 8.04
+    },
+    {
+      "idle": 105,
+      "minutes": 135,
+      "compute": 8.1,
+      "storage": 0.24,
+      "total": 8.34
+    },
+    {
+      "idle": 110,
+      "minutes": 140,
+      "compute": 8.4,
+      "storage": 0.24,
+      "total": 8.64
+    },
+    {
+      "idle": 115,
+      "minutes": 145,
+      "compute": 8.7,
+      "storage": 0.24,
+      "total": 8.94
+    },
+    {
+      "idle": 120,
+      "minutes": 150,
+      "compute": 9.0,
+      "storage": 0.24,
+      "total": 9.24
+    }
+  ],
+  "selected": {
+    "idle": 0,
+    "minutes": 30,
+    "compute": 1.8,
+    "storage": 0.24,
+    "total": 2.04
+  },
+  "work": 30,
+  "hours": 24,
+  "rate": 3.6,
+  "disk_rate": 0.01
+}

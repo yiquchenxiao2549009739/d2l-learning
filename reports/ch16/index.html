@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第 16 章 · 附录 · 深度学习工具</title>
+<link rel="stylesheet" href="reader.css">
+</head>
+<body>
+<header>
+  <div class="bar"><div><span>动手学深度学习</span><b>第 16 章</b>附录 · 深度学习工具</div>
+    <div class="links"><a id="source" target="_blank" rel="noopener">源代码 ↗</a>
+    <a id="pdf" target="_blank" rel="noopener">本节 PDF ↗</a></div>
+  </div>
+</header>
+<div class="layout">
+  <aside>
+    <nav aria-label="附录目录" id="chapters"></nav>
+  </aside>
+  <main>
+    <p class="mark" id="mark"></p>
+    <h1 id="question"></h1>
+    <p id="intro"></p>
+    <div class="study">
+      <section>
+        <div class="toolbar" role="group" aria-label="切换不同实验的图">
+          <button id="base" type="button"></button>
+          <button id="compare" type="button"></button>
+          <button id="local" type="button" hidden>本次运行</button>
+        </div>
+        <figure>
+          <a id="zoom" target="_blank" rel="noopener" title="点击看原图"><img id="plot" alt=""></a>
+          <figcaption aria-live="polite" id="guide"></figcaption>
+        </figure>
+        <div class="lab">
+          <div class="labtitle">
+            <label for="adjust" id="control"></label>
+            <output for="adjust" id="amount"></output>
+          </div>
+          <input id="adjust" type="range" min="0" max="4" value="0">
+          <p id="result" aria-live="polite"></p>
+        </div>
+        <p class="prompt"><strong>动手试一试</strong><span id="change"></span></p>
+      </section>
+      <section class="reading">
+        <p id="notebook"><a href="../../lessons/ch16/01_notebook.ipynb" target="_blank" rel="noopener">打开配套笔记本 .ipynb ↗</a>　可用 VS Code 逐格执行</p>
+        <h2>先想清楚</h2>
+        <p id="principle"></p>
+        <details id="example">
+          <summary id="example-title"></summary>
+          <table id="examples"></table>
+          <p id="worked"></p>
+          <p id="tip"></p>
+        </details>
+        <h2>读懂这几行</h2>
+        <pre id="code"></pre>
+        <p id="line1"></p>
+        <p id="line2"></p>
+        <details id="how">
+          <summary>运行命令和随堂练习</summary>
+          <p>在项目根目录打开 PowerShell，先执行前两行，再用第三行改参。交互终端会尝试打开本次运行图。</p>
+          <pre id="commands"></pre>
+          <p id="expected"></p>
+          <p id="task"></p>
+          <p>打开下面的练习文件，替换 None，保存后运行。</p>
+          <pre id="check"></pre>
+          <p><a href="verification.md" target="_blank" rel="noopener">操作步骤、环境和复现记录 ↗</a></p>
+        </details>
+      </section>
+    </div>
+    <section id="finish" hidden>
+      <h2>复现实验时，先找出第一处差异</h2>
+      <p>换一批数据，或者换一台机器，结果变了。先从下面选一个现象，再回到对应的实验核对。</p>
+      <div class="checks">
+        <a href="#s1">改了参数，图没变<span>按顺序重跑依赖它的代码格。</span></a>
+        <a href="#s2">关了网页，仍有费用<span>分别检查实例、磁盘和独立任务。</span></a>
+        <a href="#s3">换机器后，下一步变了<span>对照优化器状态和下一批数据。</span></a>
+        <a href="#s4">单步变慢，整轮却更快<span>用批量除以秒数，比较吞吐量。</span></a>
+        <a href="#s5">本机改了，别人看不到<span>检查暂存区和分享的提交。</span></a>
+        <button id="recheck" type="button">第一步只走了三分之一<span>验算损失和优化器各除过几次。</span></button>
+      </div>
+    </section>
+    <footer><p id="transition"></p><a id="next"></a></footer>
+  </main>
+</div>
+<noscript>请在浏览器中启用 JavaScript，或打开项目 output/pdf 里的第 16 章各节手册。</noscript>
+<script src="pages.js"></script>
+<script src="explore.js"></script>
+<script src="reader.js"></script>
+</body>
+</html>
