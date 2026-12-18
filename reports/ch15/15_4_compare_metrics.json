@@ -1,0 +1,53 @@
+{
+  "section": "15.4",
+  "device": "cpu",
+  "option": {
+    "reverse": 1
+  },
+  "seed": 1504,
+  "torch": "2.4.1+cu121",
+  "train_counts": [
+    3200,
+    3200,
+    3200
+  ],
+  "valid_counts": [
+    300,
+    300,
+    300
+  ],
+  "vocab": 3909,
+  "shape": [
+    9600,
+    32
+  ],
+  "truncated": [
+    99,
+    0
+  ],
+  "examples": [
+    {
+      "p": "a child is running",
+      "h": "a child in a red coat is running",
+      "label": 2,
+      "why": "仅知道在跑，无法推出外套颜色。"
+    },
+    {
+      "p": "the child is standing still",
+      "h": "a child in a red coat is running",
+      "label": 1,
+      "why": "静止站立与正在跑不能同时成立。"
+    },
+    {
+      "p": "the child is running to school",
+      "h": "a child in a red coat is running",
+      "label": 2,
+      "why": "知道去学校，也推不出穿了红外套。"
+    }
+  ],
+  "labels": [
+    "蕴含",
+    "矛盾",
+    "中立"
+  ]
+}

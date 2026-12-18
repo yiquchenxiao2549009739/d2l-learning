@@ -409,7 +409,7 @@ def workbook_story(spec):
         result.append(FrameBreak())
         result.extend(markdown_blocks(right, path.parent, 253, WorkbookDoc.side_width))
     # 三页图解手册留有较多空间，放大讲解和操作命令，旧手册保持原字号。
-    if spec["section"].startswith(("12.", "13.", "14.")):
+    if spec["section"].startswith(("12.", "13.", "14.", "15.")):
         body_style = STYLES["Body"].clone("VisualBody", fontSize=11.8, leading=20.5)
         for i, item in enumerate(result):
             if isinstance(item, Paragraph) and item.style.name == "Body":
@@ -1098,6 +1098,34 @@ SPECS = [
          pages="教材 PDF 716-720 · 正文 698-702",
          source="docs/ch14/10_pretrain.md", start="## 01",
          workbook=True, filename="14.10-预训练BERT-实验手册.pdf"),
+    dict(section="15.1", title="情感分析及数据集", date="2026-12-18", chapter="第 15 章",
+         pages="教材 PDF 722-725 · 正文 704-707",
+         source="docs/ch15/01_imdb.md", start="## 01",
+         workbook=True, filename="15.1-情感分析及数据集-实验手册.pdf"),
+    dict(section="15.2", title="情感分析：使用循环神经网络", date="2026-12-18", chapter="第 15 章",
+         pages="教材 PDF 726-729 · 正文 708-711",
+         source="docs/ch15/02_bilstm.md", start="## 01",
+         workbook=True, filename="15.2-情感分析：使用循环神经网络-实验手册.pdf"),
+    dict(section="15.3", title="情感分析：使用卷积神经网络", date="2026-12-18", chapter="第 15 章",
+         pages="教材 PDF 730-736 · 正文 712-718",
+         source="docs/ch15/03_textcnn.md", start="## 01",
+         workbook=True, filename="15.3-情感分析：使用卷积神经网络-实验手册.pdf"),
+    dict(section="15.4", title="自然语言推断与数据集", date="2026-12-18", chapter="第 15 章",
+         pages="教材 PDF 737-741 · 正文 719-723",
+         source="docs/ch15/04_snli.md", start="## 01",
+         workbook=True, filename="15.4-自然语言推断与数据集-实验手册.pdf"),
+    dict(section="15.5", title="自然语言推断：使用注意力", date="2026-12-18", chapter="第 15 章",
+         pages="教材 PDF 742-748 · 正文 724-730",
+         source="docs/ch15/05_attention.md", start="## 01",
+         workbook=True, filename="15.5-自然语言推断：使用注意力-实验手册.pdf"),
+    dict(section="15.6", title="针对序列级和词元级应用微调BERT", date="2026-12-18", chapter="第 15 章",
+         pages="教材 PDF 749-752 · 正文 731-734",
+         source="docs/ch15/06_heads.md", start="## 01",
+         workbook=True, filename="15.6-针对序列级和词元级应用微调BERT-实验手册.pdf"),
+    dict(section="15.7", title="自然语言推断：微调BERT", date="2026-12-18", chapter="第 15 章",
+         pages="教材 PDF 752-758 · 正文 734-740",
+         source="docs/ch15/07_finetune.md", start="## 01",
+         workbook=True, filename="15.7-自然语言推断：微调BERT-实验手册.pdf"),
 ]
 
 

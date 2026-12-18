@@ -1,0 +1,130 @@
+{
+  "section": "15.2",
+  "device": "cuda",
+  "option": {
+    "bidirectional": 0
+  },
+  "seed": 1502,
+  "torch": "2.4.1+cu121",
+  "history": [
+    {
+      "loss": 0.6947896480560303,
+      "correct": 391,
+      "count": 800,
+      "confusion": [
+        [
+          165,
+          235
+        ],
+        [
+          174,
+          226
+        ]
+      ]
+    },
+    {
+      "loss": 0.6858758330345154,
+      "correct": 477,
+      "count": 800,
+      "confusion": [
+        [
+          85,
+          315
+        ],
+        [
+          8,
+          392
+        ]
+      ]
+    },
+    {
+      "loss": 0.6647504568099976,
+      "correct": 495,
+      "count": 800,
+      "confusion": [
+        [
+          252,
+          148
+        ],
+        [
+          157,
+          243
+        ]
+      ]
+    },
+    {
+      "loss": 0.5844491720199585,
+      "correct": 566,
+      "count": 800,
+      "confusion": [
+        [
+          265,
+          135
+        ],
+        [
+          99,
+          301
+        ]
+      ]
+    },
+    {
+      "loss": 0.6518303751945496,
+      "correct": 503,
+      "count": 800,
+      "confusion": [
+        [
+          368,
+          32
+        ],
+        [
+          265,
+          135
+        ]
+      ]
+    },
+    {
+      "loss": 0.5888838768005371,
+      "correct": 569,
+      "count": 800,
+      "confusion": [
+        [
+          240,
+          160
+        ],
+        [
+          71,
+          329
+        ]
+      ]
+    },
+    {
+      "loss": 0.5590832233428955,
+      "correct": 583,
+      "count": 800,
+      "confusion": [
+        [
+          295,
+          105
+        ],
+        [
+          112,
+          288
+        ]
+      ]
+    }
+  ],
+  "reviews": [
+    "this movie was great",
+    "this movie was terrible",
+    "the story was slow but the ending was wonderful"
+  ],
+  "prob": [
+    0.6416904926300049,
+    0.1608893871307373,
+    0.6307857036590576
+  ],
+  "vocab": 18777,
+  "matched": 17799,
+  "dim": 48,
+  "trainable": 19298
+}

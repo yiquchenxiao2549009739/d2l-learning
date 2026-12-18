@@ -1,0 +1,154 @@
+{
+  "section": "15.3",
+  "device": "cuda",
+  "option": {
+    "wide": 1
+  },
+  "seed": 1503,
+  "torch": "2.4.1+cu121",
+  "widths": [
+    3,
+    4,
+    5
+  ],
+  "channel": 6,
+  "windows": [
+    "the story was",
+    "story was slow",
+    "was slow but",
+    "slow but the",
+    "but the ending",
+    "the ending was",
+    "ending was wonderful"
+  ],
+  "response": [
+    0.0,
+    0.4148519039154053,
+    0.0,
+    0.07734319567680359,
+    0.0,
+    0.8401111364364624,
+    0.0
+  ],
+  "top": 5,
+  "reviews": [
+    "this movie was great",
+    "this movie was terrible",
+    "the story was slow but the ending was wonderful"
+  ],
+  "prob": [
+    0.5491408109664917,
+    0.23242655396461487,
+    0.561781108379364
+  ],
+  "history": [
+    {
+      "loss": 0.7043944597244263,
+      "correct": 390,
+      "count": 800,
+      "confusion": [
+        [
+          381,
+          19
+        ],
+        [
+          391,
+          9
+        ]
+      ]
+    },
+    {
+      "loss": 0.5664604306221008,
+      "correct": 594,
+      "count": 800,
+      "confusion": [
+        [
+          240,
+          160
+        ],
+        [
+          46,
+          354
+        ]
+      ]
+    },
+    {
+      "loss": 0.4944470226764679,
+      "correct": 613,
+      "count": 800,
+      "confusion": [
+        [
+          307,
+          93
+        ],
+        [
+          94,
+          306
+        ]
+      ]
+    },
+    {
+      "loss": 0.4705411195755005,
+      "correct": 625,
+      "count": 800,
+      "confusion": [
+        [
+          281,
+          119
+        ],
+        [
+          56,
+          344
+        ]
+      ]
+    },
+    {
+      "loss": 0.4976498782634735,
+      "correct": 614,
+      "count": 800,
+      "confusion": [
+        [
+          344,
+          56
+        ],
+        [
+          130,
+          270
+        ]
+      ]
+    },
+    {
+      "loss": 0.4906836748123169,
+      "correct": 627,
+      "count": 800,
+      "confusion": [
+        [
+          341,
+          59
+        ],
+        [
+          114,
+          286
+        ]
+      ]
+    },
+    {
+      "loss": 0.4953625500202179,
+      "correct": 630,
+      "count": 800,
+      "confusion": [
+        [
+          322,
+          78
+        ],
+        [
+          92,
+          308
+        ]
+      ]
+    }
+  ],
+  "vocab": 18777,
+  "matched": 17799,
+  "trainable": 977540
+}

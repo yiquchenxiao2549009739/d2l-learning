@@ -1,0 +1,75 @@
+{
+  "section": "15.1",
+  "device": "cpu",
+  "option": {
+    "length": 128
+  },
+  "seed": 1501,
+  "torch": "2.4.1+cu121",
+  "train": 3200,
+  "valid": 800,
+  "pos": 1600,
+  "vocab": 18777,
+  "total": 742155,
+  "shape": [
+    3200,
+    128
+  ],
+  "unknown": 6856,
+  "stats": [
+    {
+      "width": 32,
+      "kept": 102325,
+      "cut": 3190,
+      "padding": 75
+    },
+    {
+      "width": 64,
+      "kept": 202554,
+      "cut": 3040,
+      "padding": 2246
+    },
+    {
+      "width": 96,
+      "kept": 296619,
+      "cut": 2821,
+      "padding": 10581
+    },
+    {
+      "width": 128,
+      "kept": 381677,
+      "cut": 2366,
+      "padding": 27923
+    },
+    {
+      "width": 160,
+      "kept": 447291,
+      "cut": 1767,
+      "padding": 64709
+    },
+    {
+      "width": 192,
+      "kept": 497286,
+      "cut": 1378,
+      "padding": 117114
+    },
+    {
+      "width": 224,
+      "kept": 536881,
+      "cut": 1106,
+      "padding": 179919
+    },
+    {
+      "width": 256,
+      "kept": 569103,
+      "cut": 906,
+      "padding": 250097
+    }
+  ],
+  "selected": {
+    "width": 128,
+    "kept": 381677,
+    "cut": 2366,
+    "padding": 27923
+  }
+}

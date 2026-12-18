@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第 15 章 · 自然语言处理 · 应用</title>
+<link rel="stylesheet" href="reader.css">
+</head>
+<body>
+<header>
+  <div class="bar"><div><span>动手学深度学习</span><b>第 15 章</b>自然语言处理 · 应用</div>
+    <div class="links"><a id="source" target="_blank" rel="noopener">源代码 ↗</a>
+    <a id="pdf" target="_blank" rel="noopener">本节 PDF ↗</a></div>
+  </div>
+</header>
+<div class="layout">
+  <aside>
+    <nav aria-label="第十五章目录" id="chapters"></nav>
+  </aside>
+  <main>
+    <p class="mark" id="mark"></p>
+    <h1 id="question"></h1>
+    <p id="intro"></p>
+    <div class="study">
+      <section>
+        <div class="toolbar" role="group" aria-label="切换不同实验的图">
+          <button id="base" type="button"></button>
+          <button id="compare" type="button"></button>
+          <button id="local" type="button" hidden>本次运行</button>
+        </div>
+        <figure>
+          <a id="zoom" target="_blank" rel="noopener" title="点击看原图"><img id="plot" alt=""></a>
+          <figcaption aria-live="polite" id="guide"></figcaption>
+        </figure>
+        <div class="lab">
+          <div class="labtitle">
+            <label for="adjust" id="control"></label>
+            <output for="adjust" id="amount"></output>
+          </div>
+          <input id="adjust" type="range" min="0" max="4" value="0">
+          <p id="result" aria-live="polite"></p>
+        </div>
+        <p class="prompt"><strong>动手试一试</strong><span id="change"></span></p>
+      </section>
+      <section class="reading">
+        <h2>先想清楚</h2>
+        <p id="principle"></p>
+        <details id="example">
+          <summary id="example-title"></summary>
+          <table id="examples"></table>
+          <p id="worked"></p>
+          <p id="tip"></p>
+        </details>
+        <h2>读懂这几行</h2>
+        <pre id="code"></pre>
+        <p id="line1"></p>
+        <p id="line2"></p>
+        <details id="how">
+          <summary>运行命令和随堂练习</summary>
+          <p>在项目根目录打开 PowerShell，先执行前两行，再用第三行改参。交互终端会尝试打开本次运行图。</p>
+          <pre id="commands"></pre>
+          <p id="expected"></p>
+          <p id="task"></p>
+          <p>打开下面的练习文件，替换 None，保存后运行。</p>
+          <pre id="check"></pre>
+          <p><a href="verification.md" target="_blank" rel="noopener">数据、权重和复现条件 ↗</a></p>
+        </details>
+      </section>
+    </div>
+    <section id="review" hidden></section>
+    <footer><p id="transition"></p><a id="next"></a></footer>
+  </main>
+</div>
+<noscript>请在浏览器中启用 JavaScript，或打开项目 output/pdf 里的第 15 章各节手册。</noscript>
+<script src="pages.js"></script>
+<script src="explore.js"></script>
+<script src="review.js"></script>
+<script src="reader.js"></script>
+</body>
+</html>
